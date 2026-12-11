@@ -1,0 +1,303 @@
+{
+  "selected_model": "xgboost",
+  "label_note": "Targets are WEAK labels (rule-based, ml/escalation/labels.py), not real escalation outcomes.",
+  "validation_at_threshold": {
+    "threshold": 0.02647952039733531,
+    "n": 39234,
+    "positives": 563,
+    "base_rate": 0.014349798644033237,
+    "accuracy": 0.8621348830096345,
+    "precision": 0.0395286963131889,
+    "recall": 0.369449378330373,
+    "f1": 0.07141630901287553,
+    "f2": 0.1384083044982699,
+    "roc_auc": 0.7300360425400357,
+    "pr_auc": 0.03220907275868961,
+    "brier": 0.014021678000763952,
+    "confusion_matrix": {
+      "labels": [
+        0,
+        1
+      ],
+      "rows_true_cols_pred": [
+        [
+          33617,
+          5054
+        ],
+        [
+          355,
+          208
+        ]
+      ]
+    }
+  },
+  "test_at_threshold": {
+    "threshold": 0.02647952039733531,
+    "n": 38580,
+    "positives": 527,
+    "base_rate": 0.013659927423535511,
+    "accuracy": 0.8376101607050285,
+    "precision": 0.03273615635179153,
+    "recall": 0.38140417457305503,
+    "f1": 0.060296985150742465,
+    "f2": 0.12184772065955383,
+    "roc_auc": 0.7086145105415991,
+    "pr_auc": 0.03468437605833154,
+    "brier": 0.013361292847907665,
+    "confusion_matrix": {
+      "labels": [
+        0,
+        1
+      ],
+      "rows_true_cols_pred": [
+        [
+          32114,
+          5939
+        ],
+        [
+          326,
+          201
+        ]
+      ]
+    }
+  },
+  "test_at_0.5": {
+    "threshold": 0.5,
+    "n": 38580,
+    "positives": 527,
+    "base_rate": 0.013659927423535511,
+    "accuracy": 0.9863400725764645,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "f2": 0.0,
+    "roc_auc": 0.7086145105415991,
+    "pr_auc": 0.03468437605833154,
+    "brier": 0.013361292847907665,
+    "confusion_matrix": {
+      "labels": [
+        0,
+        1
+      ],
+      "rows_true_cols_pred": [
+        [
+          38053,
+          0
+        ],
+        [
+          527,
+          0
+        ]
+      ]
+    }
+  },
+  "candidates_test": {
+    "logreg": {
+      "pr_auc": 0.03232959606306378,
+      "roc_auc": 0.7089462908793291,
+      "val_pr_auc": 0.03635905959935285
+    },
+    "random_forest": {
+      "pr_auc": 0.028026036867257097,
+      "roc_auc": 0.7032777763122852,
+      "val_pr_auc": 0.03291920510042394
+    },
+    "xgboost": {
+      "pr_auc": 0.034684376058331544,
+      "roc_auc": 0.7086144856088316,
+      "val_pr_auc": 0.0322090746667929
+    }
+  },
+  "test_conversation_level": {
+    "threshold": 0.02647952039733531,
+    "n": 21751,
+    "positives": 229,
+    "base_rate": 0.010528251574640246,
+    "accuracy": 0.8543055491701531,
+    "precision": 0.026722472633612365,
+    "recall": 0.3624454148471616,
+    "f1": 0.04977511244377811,
+    "f2": 0.10318249627051218,
+    "roc_auc": 0.6999217617881814,
+    "pr_auc": 0.02828475995442237,
+    "brier": 0.010382682946069132,
+    "confusion_matrix": {
+      "labels": [
+        0,
+        1
+      ],
+      "rows_true_cols_pred": [
+        [
+          18499,
+          3023
+        ],
+        [
+          146,
+          83
+        ]
+      ]
+    }
+  },
+  "test_conversation_recall_by_rule": {
+    "A1_agent_escalated": {
+      "n": 120,
+      "recall": 0.30833333333333335
+    },
+    "C1_manager_request": {
+      "n": 23,
+      "recall": 0.4782608695652174
+    },
+    "C2_human_request": {
+      "n": 5,
+      "recall": 0.6
+    },
+    "C3_escalate_word": {
+      "n": 35,
+      "recall": 0.4
+    },
+    "C4_formal_or_legal": {
+      "n": 46,
+      "recall": 0.391304347826087
+    }
+  },
+  "test_risk_levels": {
+    "low": {
+      "n": 13300,
+      "escalation_rate": 0.004285714285714286
+    },
+    "medium": {
+      "n": 19140,
+      "escalation_rate": 0.014054336468129572
+    },
+    "high": {
+      "n": 6140,
+      "escalation_rate": 0.03273615635179153
+    }
+  },
+  "ablation_validation_pr_auc": {
+    "all_features": 0.0322090746667929,
+    "conversation_features_only": 0.026647034828712578,
+    "model_1_3_outputs_only": 0.03074900782499946,
+    "length_only_logreg": 0.019414589449225434,
+    "base_rate": 0.014349798644033237
+  },
+  "test_calibration_curve": {
+    "mean_predicted": [
+      0.0016607356126452607,
+      0.004088828046629934,
+      0.006370880266510533,
+      0.008644809012681231,
+      0.011072632166744823,
+      0.013778858315518262,
+      0.016968575298994735,
+      0.021176634458250458,
+      0.027331682772290186,
+      0.04399560658022676
+    ],
+    "fraction_positive": [
+      0.002592016588906169,
+      0.002592016588906169,
+      0.00673924313115604,
+      0.00673924313115604,
+      0.008812856402280975,
+      0.012441679626749611,
+      0.016329704510108865,
+      0.01918092275790565,
+      0.024883359253499222,
+      0.036288232244686365
+    ]
+  },
+  "shap_global_top15": [
+    {
+      "feature": "customer_chars_max",
+      "mean_abs_shap": 0.22757785022258759,
+      "description": "Long customer messages",
+      "higher_value_raises_risk": true
+    },
+    {
+      "feature": "first_intent_other",
+      "mean_abs_shap": 0.17044605314731598,
+      "description": "Issue type: other",
+      "higher_value_raises_risk": false
+    },
+    {
+      "feature": "sent_pos_mean",
+      "mean_abs_shap": 0.14215409755706787,
+      "description": "Little positive sentiment",
+      "higher_value_raises_risk": false
+    },
+    {
+      "feature": "sent_neg_max",
+      "mean_abs_shap": 0.12473547458648682,
+      "description": "Strongly negative message",
+      "higher_value_raises_risk": true
+    },
+    {
+      "feature": "emo_confusion_mean",
+      "mean_abs_shap": 0.10060770064592361,
+      "description": "High confusion probability",
+      "higher_value_raises_risk": false
+    },
+    {
+      "feature": "sent_neg_mean",
+      "mean_abs_shap": 0.09653951972723007,
+      "description": "Mostly negative customer messages",
+      "higher_value_raises_risk": true
+    },
+    {
+      "feature": "customer_chars_mean",
+      "mean_abs_shap": 0.0942828580737114,
+      "description": "Long customer messages",
+      "higher_value_raises_risk": true
+    },
+    {
+      "feature": "intent_conf_mean",
+      "mean_abs_shap": 0.08640224486589432,
+      "description": "Unclear issue type (low intent confidence)",
+      "higher_value_raises_risk": false
+    },
+    {
+      "feature": "emo_frustration_max",
+      "mean_abs_shap": 0.0850353091955185,
+      "description": "High frustration probability",
+      "higher_value_raises_risk": true
+    },
+    {
+      "feature": "emo_happiness_mean",
+      "mean_abs_shap": 0.080516517162323,
+      "description": "Little positive emotion",
+      "higher_value_raises_risk": false
+    },
+    {
+      "feature": "emo_fear_max",
+      "mean_abs_shap": 0.07632581889629364,
+      "description": "Worry / fear detected",
+      "higher_value_raises_risk": false
+    },
+    {
+      "feature": "emo_frustration_last",
+      "mean_abs_shap": 0.07534734904766083,
+      "description": "Frustration in latest message",
+      "higher_value_raises_risk": true
+    },
+    {
+      "feature": "emo_sadness_mean",
+      "mean_abs_shap": 0.06957615166902542,
+      "description": "Sadness detected",
+      "higher_value_raises_risk": false
+    },
+    {
+      "feature": "emo_anger_mean",
+      "mean_abs_shap": 0.06555071473121643,
+      "description": "High anger probability",
+      "higher_value_raises_risk": false
+    },
+    {
+      "feature": "first_intent_general_inquiry",
+      "mean_abs_shap": 0.06104256212711334,
+      "description": "Issue type: general inquiry",
+      "higher_value_raises_risk": false
+    }
+  ],
+  "shap_note": "SHAP values show which features moved the model's score on this data. They describe associations learned from weak labels, not causes of escalation."
+}

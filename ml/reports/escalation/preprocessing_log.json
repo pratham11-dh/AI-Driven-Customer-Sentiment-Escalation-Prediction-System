@@ -1,0 +1,106 @@
+{
+  "twcs_rows": 2811774,
+  "twcs_missing_values": {
+    "tweet_id": 0,
+    "author_id": 0,
+    "inbound": 0,
+    "created_at": 0,
+    "text": 0,
+    "response_tweet_id": 1040629,
+    "in_response_to_tweet_id": 794335
+  },
+  "twcs_duplicate_tweet_ids": 0,
+  "threads_total": 798197,
+  "threads_retail_two_party_any_length": 166221,
+  "threads_kept": 164508,
+  "threads_by_detected_language": {
+    "ENGLISH": 145849,
+    "JAPANESE": 6481,
+    "SPANISH": 4331,
+    "FRENCH": 3143,
+    "GERMAN": 2342,
+    "PORTUGUESE": 1543,
+    "ITALIAN": 730,
+    "DUTCH": 67,
+    "UNKNOWN": 22
+  },
+  "threads_dropped_not_english": 18658,
+  "threads_kept_english": 145850,
+  "weak_label_rules": [
+    "C1_manager_request",
+    "C2_human_request",
+    "C3_escalate_word",
+    "C4_formal_or_legal",
+    "A1_agent_escalated"
+  ],
+  "threads_by_trigger_rule": {
+    "C3_escalate_word": 531,
+    "C4_formal_or_legal": 743,
+    "A1_agent_escalated": 791,
+    "C1_manager_request": 261,
+    "C2_human_request": 102
+  },
+  "label_rate_by_split": {
+    "test": 0.0162,
+    "train": 0.0164,
+    "validation": 0.0166
+  },
+  "threads_by_split": {
+    "train": 102095,
+    "validation": 21878,
+    "test": 21877
+  },
+  "split_time_ranges": {
+    "test": [
+      "2017-11-27 15:12:05+00:00",
+      "2017-12-03 23:04:17+00:00"
+    ],
+    "train": [
+      "2015-03-14 08:58:24+00:00",
+      "2017-11-19 15:25:34+00:00"
+    ],
+    "validation": [
+      "2017-11-19 15:25:59+00:00",
+      "2017-11-27 15:12:04+00:00"
+    ]
+  },
+  "threads_by_company": {
+    "AmazonHelp": 59473,
+    "Tesco": 15493,
+    "UPSHelp": 13905,
+    "AskTarget": 10382,
+    "sainsburys": 10067,
+    "marksandspencer": 7411,
+    "ArgosHelpers": 6875,
+    "AldiUK": 6000,
+    "Morrisons": 5486,
+    "AskeBay": 5080,
+    "Walmart": 2136,
+    "NikeSupport": 1284,
+    "sizehelpteam": 1170,
+    "NeweggService": 677,
+    "MOO": 411
+  },
+  "label_rate_by_company": {
+    "AldiUK": 0.0017,
+    "AmazonHelp": 0.0282,
+    "ArgosHelpers": 0.014,
+    "AskTarget": 0.0061,
+    "AskeBay": 0.0157,
+    "MOO": 0.0,
+    "Morrisons": 0.006,
+    "NeweggService": 0.003,
+    "NikeSupport": 0.0023,
+    "Tesco": 0.0123,
+    "UPSHelp": 0.0086,
+    "Walmart": 0.0009,
+    "marksandspencer": 0.008,
+    "sainsburys": 0.0054,
+    "sizehelpteam": 0.0026
+  },
+  "trigger_position": {
+    "trigger_is_first_message": 699,
+    "trigger_role_customer": 1599
+  },
+  "duplicate_customer_texts_across_threads": 4394
+}

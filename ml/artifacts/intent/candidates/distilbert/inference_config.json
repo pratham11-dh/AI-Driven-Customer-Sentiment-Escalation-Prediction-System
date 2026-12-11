@@ -1,0 +1,9 @@
+{
+  "base_model": "distilbert-base-uncased",
+  "max_len": 64,
+  "best_epoch": 3,
+  "preprocessing": "ml.sentiment.text_preprocessing.clean_text (shared with Models 1-2)",
+  "output": "softmax over 12 intents",
+  "torch": "2.12.0",
+  "transformers": "5.10.2"
+}

@@ -1,0 +1,120 @@
+{
+  "mapping": {
+    "anger": [
+      "anger",
+      "disgust"
+    ],
+    "frustration": [
+      "annoyance",
+      "disappointment",
+      "disapproval"
+    ],
+    "sadness": [
+      "sadness",
+      "grief",
+      "remorse"
+    ],
+    "happiness": [
+      "joy",
+      "amusement",
+      "excitement",
+      "gratitude",
+      "relief",
+      "optimism",
+      "admiration",
+      "love",
+      "pride"
+    ],
+    "fear": [
+      "fear",
+      "nervousness"
+    ],
+    "confusion": [
+      "confusion"
+    ],
+    "neutral": [
+      "neutral"
+    ]
+  },
+  "dropped_goemotions_labels": [
+    "approval",
+    "caring",
+    "curiosity",
+    "desire",
+    "embarrassment",
+    "realization",
+    "surprise"
+  ],
+  "train": {
+    "rows_raw": 43410,
+    "dropped_no_mapped_label": 6145,
+    "dropped_empty": 0,
+    "dropped_conflicting_label_rows": 193,
+    "dropped_duplicate_rows": 326,
+    "dropped_overlap_with_validation_or_test": 119,
+    "rows_final": 36627,
+    "positives_per_emotion": {
+      "anger": 2273,
+      "frustration": 5376,
+      "sadness": 1842,
+      "happiness": 13362,
+      "fear": 719,
+      "confusion": 1353,
+      "neutral": 14043
+    },
+    "labels_per_example": {
+      "1": 34334,
+      "2": 2245,
+      "3": 48
+    },
+    "single_label_share": 0.9374,
+    "sha256": "d0e7ebdb22c5aab971ee765aa2c31607d29ed0488f8bde487230fc296d0ccef3"
+  },
+  "validation": {
+    "rows_raw": 5426,
+    "dropped_no_mapped_label": 794,
+    "dropped_empty": 0,
+    "dropped_conflicting_label_rows": 0,
+    "dropped_duplicate_rows": 20,
+    "dropped_overlap_with_test": 21,
+    "rows_final": 4591,
+    "positives_per_emotion": {
+      "anger": 285,
+      "frustration": 712,
+      "sadness": 209,
+      "happiness": 1684,
+      "fear": 105,
+      "confusion": 151,
+      "neutral": 1760
+    },
+    "labels_per_example": {
+      "1": 4284,
+      "2": 299,
+      "3": 8
+    },
+    "single_label_share": 0.9331,
+    "sha256": "3bf4bbb97ae963da1a08196d7bba11bb33e113e991732edfd936e6dd342abbc3"
+  },
+  "test": {
+    "rows_raw": 5427,
+    "dropped_no_mapped_label": 805,
+    "dropped_empty": 0,
+    "rows_final": 4622,
+    "positives_per_emotion": {
+      "anger": 312,
+      "frustration": 699,
+      "sadness": 212,
+      "happiness": 1650,
+      "fear": 98,
+      "confusion": 153,
+      "neutral": 1787
+    },
+    "labels_per_example": {
+      "1": 4336,
+      "2": 283,
+      "3": 3
+    },
+    "single_label_share": 0.9381,
+    "sha256": "d3f86dba69f4e8468beae6f68580c70e2a5c8bb24235d624df00273718a4d6a0"
+  }
+}

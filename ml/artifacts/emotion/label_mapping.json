@@ -1,0 +1,75 @@
+{
+  "emotions": [
+    "anger",
+    "frustration",
+    "sadness",
+    "happiness",
+    "fear",
+    "confusion",
+    "neutral"
+  ],
+  "label2id": {
+    "anger": 0,
+    "frustration": 1,
+    "sadness": 2,
+    "happiness": 3,
+    "fear": 4,
+    "confusion": 5,
+    "neutral": 6
+  },
+  "id2label": {
+    "0": "anger",
+    "1": "frustration",
+    "2": "sadness",
+    "3": "happiness",
+    "4": "fear",
+    "5": "confusion",
+    "6": "neutral"
+  },
+  "goemotions_to_target": {
+    "anger": [
+      "anger",
+      "disgust"
+    ],
+    "frustration": [
+      "annoyance",
+      "disappointment",
+      "disapproval"
+    ],
+    "sadness": [
+      "sadness",
+      "grief",
+      "remorse"
+    ],
+    "happiness": [
+      "joy",
+      "amusement",
+      "excitement",
+      "gratitude",
+      "relief",
+      "optimism",
+      "admiration",
+      "love",
+      "pride"
+    ],
+    "fear": [
+      "fear",
+      "nervousness"
+    ],
+    "confusion": [
+      "confusion"
+    ],
+    "neutral": [
+      "neutral"
+    ]
+  },
+  "goemotions_dropped": [
+    "approval",
+    "caring",
+    "curiosity",
+    "desire",
+    "embarrassment",
+    "realization",
+    "surprise"
+  ]
+}

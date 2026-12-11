@@ -1,0 +1,240 @@
+{
+  "rows_loaded_by_source": {
+    "bitext_ecom": 44884,
+    "bitext_cs": 26872,
+    "clinc150": 23850,
+    "banking77": 13083,
+    "bitext_media": 7437
+  },
+  "media_rows_excluded_for_account_wording": 563,
+  "rows_dropped_unmapped_by_source": {
+    "banking77": 10253,
+    "clinc150": 6450,
+    "bitext_ecom": 4959,
+    "bitext_cs": 997
+  },
+  "rows_dropped_conflicting_targets": 14,
+  "conflicting_examples": [
+    {
+      "key": "how do i change my address",
+      "source": [
+        "bitext_cs",
+        "banking77",
+        "banking77"
+      ],
+      "source_intent": [
+        "change_shipping_address",
+        "edit_personal_details",
+        "edit_personal_details"
+      ]
+    },
+    {
+      "key": "i have to delete my profile where can i do it",
+      "source": [
+        "bitext_ecom",
+        "bitext_media"
+      ],
+      "source_intent": [
+        "close_account",
+        "cancel_subscription"
+      ]
+    },
+    {
+      "key": "i need a user",
+      "source": [
+        "bitext_cs",
+        "bitext_media"
+      ],
+      "source_intent": [
+        "create_account",
+        "subscribe"
+      ]
+    },
+    {
+      "key": "i need to update my address",
+      "source": [
+        "bitext_cs",
+        "banking77",
+        "clinc150"
+      ],
+      "source_intent": [
+        "change_shipping_address",
+        "edit_personal_details",
+        "oos"
+      ]
+    },
+    {
+      "key": "i would like to register help me",
+      "source": [
+        "bitext_ecom",
+        "bitext_media"
+      ],
+      "source_intent": [
+        "open_account",
+        "subscribe"
+      ]
+    },
+    {
+      "key": "id like to register how do i do it",
+      "source": [
+        "bitext_ecom",
+        "bitext_media"
+      ],
+      "source_intent": [
+        "open_account",
+        "subscribe"
+      ]
+    }
+  ],
+  "rows_dropped_duplicates": 4452,
+  "train_rows_dropped_sharing_skeleton_with_val_or_test": 3389,
+  "validation_rows_dropped_sharing_skeleton_with_test": 593,
+  "before_caps": {
+    "test": {
+      "account_access": 950,
+      "delivery_issue": 912,
+      "general_inquiry": 1868,
+      "order_cancellation": 216,
+      "order_tracking": 381,
+      "other": 4115,
+      "payment_issue": 904,
+      "product_complaint": 193,
+      "refund_request": 381,
+      "return_replacement": 610,
+      "subscription_issue": 777,
+      "technical_support": 179
+    },
+    "train": {
+      "account_access": 7504,
+      "delivery_issue": 6545,
+      "general_inquiry": 14322,
+      "order_cancellation": 1823,
+      "order_tracking": 2111,
+      "other": 8645,
+      "payment_issue": 4913,
+      "product_complaint": 1628,
+      "refund_request": 4230,
+      "return_replacement": 4660,
+      "subscription_issue": 6619,
+      "technical_support": 1546
+    },
+    "validation": {
+      "account_access": 919,
+      "delivery_issue": 680,
+      "general_inquiry": 2139,
+      "order_cancellation": 235,
+      "order_tracking": 218,
+      "other": 1853,
+      "payment_issue": 558,
+      "product_complaint": 164,
+      "refund_request": 722,
+      "return_replacement": 415,
+      "subscription_issue": 920,
+      "technical_support": 164
+    }
+  },
+  "test_nearest_train_cosine": {
+    "overall": {
+      "p50": 0.788,
+      "share_ge_0.9": 0.084,
+      "share_ge_0.8": 0.45
+    },
+    "by_source": {
+      "banking77": {
+        "p50": 0.652,
+        "share_ge_0.9": 0.028
+      },
+      "bitext_cs": {
+        "p50": 0.831,
+        "share_ge_0.9": 0.157
+      },
+      "bitext_ecom": {
+        "p50": 0.802,
+        "share_ge_0.9": 0.082
+      },
+      "bitext_media": {
+        "p50": 0.787,
+        "share_ge_0.9": 0.048
+      },
+      "clinc150": {
+        "p50": 0.614,
+        "share_ge_0.9": 0.012
+      }
+    }
+  },
+  "train": {
+    "rows": 31108,
+    "per_intent": {
+      "refund_request": 3000,
+      "order_cancellation": 1823,
+      "order_tracking": 2111,
+      "payment_issue": 3000,
+      "product_complaint": 1628,
+      "technical_support": 1546,
+      "account_access": 3000,
+      "subscription_issue": 3000,
+      "delivery_issue": 3000,
+      "general_inquiry": 3000,
+      "return_replacement": 3000,
+      "other": 3000
+    },
+    "per_source": {
+      "bitext_ecom": 14788,
+      "bitext_cs": 8773,
+      "clinc150": 3226,
+      "bitext_media": 2666,
+      "banking77": 1655
+    },
+    "sha256": "5c75edad25b5775da6fa3fb665591172e7b35e5da5471a976af49cfc71b68266"
+  },
+  "validation": {
+    "rows": 4696,
+    "per_intent": {
+      "refund_request": 500,
+      "order_cancellation": 235,
+      "order_tracking": 218,
+      "payment_issue": 500,
+      "product_complaint": 164,
+      "technical_support": 164,
+      "account_access": 500,
+      "subscription_issue": 500,
+      "delivery_issue": 500,
+      "general_inquiry": 500,
+      "return_replacement": 415,
+      "other": 500
+    },
+    "per_source": {
+      "bitext_ecom": 2026,
+      "bitext_cs": 1489,
+      "clinc150": 556,
+      "bitext_media": 444,
+      "banking77": 181
+    },
+    "sha256": "c33ee36cf11c93b0011d09255b341c469c5be93fb17e1fbb42c951b321b658ac"
+  },
+  "test": {
+    "rows": 6737,
+    "per_intent": {
+      "refund_request": 381,
+      "order_cancellation": 216,
+      "order_tracking": 381,
+      "payment_issue": 800,
+      "product_complaint": 193,
+      "technical_support": 179,
+      "account_access": 800,
+      "subscription_issue": 777,
+      "delivery_issue": 800,
+      "general_inquiry": 800,
+      "return_replacement": 610,
+      "other": 800
+    },
+    "per_source": {
+      "bitext_ecom": 2819,
+      "bitext_cs": 1767,
+      "clinc150": 890,
+      "bitext_media": 663,
+      "banking77": 598
+    },
+    "sha256": "ca729f64d7033e5b34984dd59973a246508bce4d30b9dcedaf00325466bf02e9"
+  }
+}

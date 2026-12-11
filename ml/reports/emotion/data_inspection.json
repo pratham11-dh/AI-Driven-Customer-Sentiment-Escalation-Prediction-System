@@ -1,0 +1,655 @@
+{
+  "goemotions": {
+    "splits": {
+      "train": {
+        "sha256": "b7d74279616ae7c9b8374ab62ea9f9d6504d36a577bb17f745d720dc2b0d4e76",
+        "rows": 43410,
+        "columns": [
+          "text",
+          "labels",
+          "id"
+        ],
+        "missing_values": {
+          "text": 0,
+          "labels": 0,
+          "id": 0
+        },
+        "empty_text": 0,
+        "labels_per_example": {
+          "1": 36308,
+          "2": 6541,
+          "3": 532,
+          "4": 28,
+          "5": 1
+        },
+        "multi_label_share": 0.1636,
+        "label_counts": {
+          "neutral": 14219,
+          "admiration": 4130,
+          "approval": 2939,
+          "gratitude": 2662,
+          "annoyance": 2470,
+          "amusement": 2328,
+          "curiosity": 2191,
+          "love": 2086,
+          "disapproval": 2022,
+          "optimism": 1581,
+          "anger": 1567,
+          "joy": 1452,
+          "confusion": 1368,
+          "sadness": 1326,
+          "disappointment": 1269,
+          "realization": 1110,
+          "caring": 1087,
+          "surprise": 1060,
+          "excitement": 853,
+          "disgust": 793,
+          "desire": 641,
+          "fear": 596,
+          "remorse": 545,
+          "embarrassment": 303,
+          "nervousness": 164,
+          "relief": 153,
+          "pride": 111,
+          "grief": 77
+        },
+        "top_cooccurring_pairs": [
+          [
+            [
+              "admiration",
+              "gratitude"
+            ],
+            279
+          ],
+          [
+            [
+              "anger",
+              "annoyance"
+            ],
+            269
+          ],
+          [
+            [
+              "admiration",
+              "approval"
+            ],
+            246
+          ],
+          [
+            [
+              "confusion",
+              "curiosity"
+            ],
+            212
+          ],
+          [
+            [
+              "approval",
+              "neutral"
+            ],
+            202
+          ],
+          [
+            [
+              "admiration",
+              "love"
+            ],
+            192
+          ],
+          [
+            [
+              "annoyance",
+              "disapproval"
+            ],
+            178
+          ],
+          [
+            [
+              "disappointment",
+              "sadness"
+            ],
+            133
+          ],
+          [
+            [
+              "annoyance",
+              "neutral"
+            ],
+            132
+          ],
+          [
+            [
+              "admiration",
+              "joy"
+            ],
+            126
+          ],
+          [
+            [
+              "curiosity",
+              "neutral"
+            ],
+            118
+          ],
+          [
+            [
+              "annoyance",
+              "disappointment"
+            ],
+            110
+          ]
+        ],
+        "exact_duplicate_rows_incl_first": 301,
+        "normalised_duplicate_rows_incl_first": 786,
+        "unique_comment_ids": 43410,
+        "share_with_name_placeholder": 0.1396,
+        "share_with_religion_placeholder": 0.0021,
+        "tokens_after_cleaning": {
+          "p50": 18,
+          "p95": 32,
+          "p99": 36,
+          "max": 1215
+        }
+      },
+      "validation": {
+        "sha256": "d46ad5633c4fa41829d22d549743a7bf858d94129536a02af7280c281db5e63a",
+        "rows": 5426,
+        "columns": [
+          "text",
+          "labels",
+          "id"
+        ],
+        "missing_values": {
+          "text": 0,
+          "labels": 0,
+          "id": 0
+        },
+        "empty_text": 0,
+        "labels_per_example": {
+          "1": 4548,
+          "2": 809,
+          "3": 62,
+          "4": 7
+        },
+        "multi_label_share": 0.1618,
+        "label_counts": {
+          "neutral": 1766,
+          "admiration": 488,
+          "approval": 397,
+          "gratitude": 358,
+          "amusement": 303,
+          "annoyance": 303,
+          "disapproval": 292,
+          "love": 252,
+          "curiosity": 248,
+          "optimism": 209,
+          "anger": 195,
+          "joy": 172,
+          "disappointment": 163,
+          "caring": 153,
+          "confusion": 152,
+          "sadness": 143,
+          "surprise": 129,
+          "realization": 127,
+          "disgust": 97,
+          "excitement": 96,
+          "fear": 90,
+          "desire": 77,
+          "remorse": 68,
+          "embarrassment": 35,
+          "nervousness": 21,
+          "relief": 18,
+          "pride": 15,
+          "grief": 13
+        },
+        "top_cooccurring_pairs": [
+          [
+            [
+              "anger",
+              "annoyance"
+            ],
+            49
+          ],
+          [
+            [
+              "admiration",
+              "gratitude"
+            ],
+            32
+          ],
+          [
+            [
+              "admiration",
+              "approval"
+            ],
+            31
+          ],
+          [
+            [
+              "approval",
+              "neutral"
+            ],
+            29
+          ],
+          [
+            [
+              "admiration",
+              "love"
+            ],
+            23
+          ],
+          [
+            [
+              "annoyance",
+              "disapproval"
+            ],
+            22
+          ],
+          [
+            [
+              "annoyance",
+              "neutral"
+            ],
+            21
+          ],
+          [
+            [
+              "curiosity",
+              "neutral"
+            ],
+            21
+          ],
+          [
+            [
+              "confusion",
+              "curiosity"
+            ],
+            19
+          ],
+          [
+            [
+              "disapproval",
+              "neutral"
+            ],
+            16
+          ],
+          [
+            [
+              "admiration",
+              "joy"
+            ],
+            15
+          ],
+          [
+            [
+              "admiration",
+              "optimism"
+            ],
+            15
+          ]
+        ],
+        "exact_duplicate_rows_incl_first": 5,
+        "normalised_duplicate_rows_incl_first": 38,
+        "unique_comment_ids": 5426,
+        "share_with_name_placeholder": 0.1358,
+        "share_with_religion_placeholder": 0.0013,
+        "tokens_after_cleaning": {
+          "p50": 18,
+          "p95": 32,
+          "p99": 36,
+          "max": 101
+        }
+      },
+      "test": {
+        "sha256": "fd0953e535ba2569edc6a1daaa1133f8e4b9071691d540c9bab812fda132bc26",
+        "rows": 5427,
+        "columns": [
+          "text",
+          "labels",
+          "id"
+        ],
+        "missing_values": {
+          "text": 0,
+          "labels": 0,
+          "id": 0
+        },
+        "empty_text": 0,
+        "labels_per_example": {
+          "1": 4590,
+          "2": 774,
+          "3": 61,
+          "4": 2
+        },
+        "multi_label_share": 0.1542,
+        "label_counts": {
+          "neutral": 1787,
+          "admiration": 504,
+          "gratitude": 352,
+          "approval": 351,
+          "annoyance": 320,
+          "curiosity": 284,
+          "disapproval": 267,
+          "amusement": 264,
+          "love": 238,
+          "anger": 198,
+          "optimism": 186,
+          "joy": 161,
+          "sadness": 156,
+          "confusion": 153,
+          "disappointment": 151,
+          "realization": 145,
+          "surprise": 141,
+          "caring": 135,
+          "disgust": 123,
+          "excitement": 103,
+          "desire": 83,
+          "fear": 78,
+          "remorse": 56,
+          "embarrassment": 37,
+          "nervousness": 23,
+          "pride": 16,
+          "relief": 11,
+          "grief": 6
+        },
+        "top_cooccurring_pairs": [
+          [
+            [
+              "anger",
+              "annoyance"
+            ],
+            30
+          ],
+          [
+            [
+              "admiration",
+              "gratitude"
+            ],
+            30
+          ],
+          [
+            [
+              "approval",
+              "neutral"
+            ],
+            27
+          ],
+          [
+            [
+              "annoyance",
+              "neutral"
+            ],
+            24
+          ],
+          [
+            [
+              "curiosity",
+              "neutral"
+            ],
+            23
+          ],
+          [
+            [
+              "annoyance",
+              "disapproval"
+            ],
+            22
+          ],
+          [
+            [
+              "confusion",
+              "curiosity"
+            ],
+            22
+          ],
+          [
+            [
+              "admiration",
+              "love"
+            ],
+            21
+          ],
+          [
+            [
+              "admiration",
+              "approval"
+            ],
+            21
+          ],
+          [
+            [
+              "disappointment",
+              "sadness"
+            ],
+            17
+          ],
+          [
+            [
+              "annoyance",
+              "disappointment"
+            ],
+            15
+          ],
+          [
+            [
+              "annoyance",
+              "disgust"
+            ],
+            14
+          ]
+        ],
+        "exact_duplicate_rows_incl_first": 11,
+        "normalised_duplicate_rows_incl_first": 26,
+        "unique_comment_ids": 5427,
+        "share_with_name_placeholder": 0.1404,
+        "share_with_religion_placeholder": 0.0041,
+        "tokens_after_cleaning": {
+          "p50": 18,
+          "p95": 32,
+          "p99": 35,
+          "max": 174
+        }
+      }
+    },
+    "cross_split_overlap_normalised": {
+      "validation_in_train": 111,
+      "test_in_train": 98,
+      "test_in_validation": 38
+    },
+    "samples": {
+      "anger": [
+        "They didn't actually run any tests to confirm it was even bone, let alone human.",
+        "Yep, hell of a listener",
+        "I'm just saying you are demanding things of us while being nasty yourself.",
+        "I just see a car incessantly hogging the middle lane despite being undertaken on the inside!",
+        "Hopefully you get a good bashing soon",
+        "TRENDY PEOPLE DANCING WITH PRODUCTS"
+      ],
+      "annoyance": [
+        "You need to look up what flaming is. Don't get offended just because I'm calling out 14 year old boys like you.",
+        "[NAME] is just another millionaire taking advantage of dumb people.",
+        "Because different characters have different advantages. Why do questions like this still get asked?",
+        "Add to that the balance mess.",
+        "Just another above average looking girl who works out for a year and gets a million followers for posting her ass. We live in a society",
+        "ITT: People defend delusional shitposts."
+      ],
+      "disappointment": [
+        "Worst ending ever! I won't spoil it but this one sucked worse than the avengers last movie!",
+        "I'll think about prime, just heard a lot of negative about them that spooks me some.",
+        "You're probably right and how terrible of them, if so. Poor [NAME].",
+        "My family never cared enough, I wish they did...",
+        "And I dub thee [NAME]. An uninteresting name for an uninteresting person who has done absolutely nothing with their life.",
+        "hate to say it but nobody outside of saskatchewan has heard of [NAME] either"
+      ],
+      "confusion": [
+        "Yep. Still don't know what you're talking about. Come back when you actually read the pdf and become informed.",
+        "So just tell me I dont want to go look, was the video cut/edited? Or is it RAW? I MUST KNOW!",
+        "But then how will I betray it?",
+        "I guess it's the word 'high'",
+        "Input: Drink candle. NPC: You don't want to get wax in your mouth, do you? Input: Maybe I do, NPC.",
+        "What do you mean by verified transactions?"
+      ],
+      "fear": [
+        "This is scary.",
+        "That ice is dangerously thin for such a hot take.",
+        "[NAME] was horrid for us",
+        "Those ears...those horrible ears",
+        "Exactly right? That's when I thought she was really really horrible.",
+        "After all that i expected it to not look terrible. Oh well."
+      ],
+      "nervousness": [
+        "Thing is...it's the media the masses take in that is driving this anxiety [NAME] or AP reader isn't falling for this",
+        "Dont worry, as you get older that will stop working or possibly even cause anxiety. ",
+        "Yeah, that was terrible. [NAME] laughing and joking at the end of that game ended his career here.",
+        "As someone with sinus and breathing problems, this makes me anxious and short of breath just looking at it.",
+        "I worry that as soon as VR and AR take off, it'll be the nail in the coffin and we will be trapped.",
+        "Disney World/Land or NYE at Time's Square have always made me nervous."
+      ],
+      "sadness": [
+        "You sound upset.",
+        "I'm so sorry. Read about you getting kicked out at home. That must be devastating",
+        "I used to do the same exact thing! Now I love the fat on my steak and watching them cut it off in japanese restaurants makes me sad.",
+        "I miss my Shrek Ghrok :(",
+        "For some reason I wanted to be a bartender when I was 8. After hearing this story, makes me feel I missed out. ",
+        "I'm still so sad we never got to see [NAME] witnessing his miracle baby's first steps. ☹️"
+      ],
+      "joy": [
+        "ive had 300ug tabs before, took 2 had full on ego death was naked with my friends jumping on moving cars ",
+        "This is the sweetest.",
+        "Happy new year!",
+        "Now is the fun part, where you try to maintain this lifestyle.",
+        "This makes me smile",
+        "And [NAME] just got laughed off the stage. How things would be different if he had won. Seriously timelines would be so different."
+      ],
+      "gratitude": [
+        "Not gonna lie. Sucked out a few, but am really trying to analyze my play afterwards. Thanks!",
+        "ok thanks I'll give it a read and try to fact check",
+        "Thanks for the recommendations!",
+        "Nice, I didn't know that! Thanks for the info.",
+        "Really glad you were there for her. I wish you both the best.",
+        "Thank you alot, I'll link to it in the post"
+      ],
+      "neutral": [
+        "Because they vote democrat and democrats are the party of Mexico",
+        "I will keep that in mind for next time",
+        "Talking about cats my lil Friend just jumped on the couch *pat pat from the nice people of reddit*",
+        "Depends, but it seems that more states restrict teen drivers from packing their cars with friends than not.",
+        "Let’s see, this house is designated Zone R3, which allows for cats, dogs, telephone answering monkeys...",
+        "This comment has been removed for breaking Rule 3: \"Top level comments must contain a genuine and unbiased attempt at an answer.\""
+      ]
+    }
+  },
+  "dair_ai_emotion": {
+    "splits": {
+      "train": {
+        "sha256": "10817f0f2ea42358bc62f69a09dfb8bd71701727df6d5a387bea742f3ea06417",
+        "rows": 16000,
+        "columns": [
+          "text",
+          "label"
+        ],
+        "missing_values": {
+          "text": 0,
+          "label": 0
+        },
+        "label_type": "single-label",
+        "label_counts": {
+          "sadness": 4666,
+          "joy": 5362,
+          "love": 1304,
+          "anger": 2159,
+          "fear": 1937,
+          "surprise": 572
+        },
+        "exact_duplicate_rows_incl_first": 62,
+        "share_starting_i_feel_or_im_feeling": 0.4588,
+        "lowercase_only_share": 1.0
+      },
+      "validation": {
+        "sha256": "c70f0e660b5ebd1ea9a37d2a851f516f08a6d6477cdfc11be204e22a2f1102fd",
+        "rows": 2000,
+        "columns": [
+          "text",
+          "label"
+        ],
+        "missing_values": {
+          "text": 0,
+          "label": 0
+        },
+        "label_type": "single-label",
+        "label_counts": {
+          "sadness": 550,
+          "joy": 704,
+          "love": 178,
+          "anger": 275,
+          "fear": 212,
+          "surprise": 81
+        },
+        "exact_duplicate_rows_incl_first": 4,
+        "share_starting_i_feel_or_im_feeling": 0.4475,
+        "lowercase_only_share": 1.0
+      },
+      "test": {
+        "sha256": "6f8407fa1ca9c310f55781f082ed73812f6551e8dda2c61973123a121869245b",
+        "rows": 2000,
+        "columns": [
+          "text",
+          "label"
+        ],
+        "missing_values": {
+          "text": 0,
+          "label": 0
+        },
+        "label_type": "single-label",
+        "label_counts": {
+          "sadness": 581,
+          "joy": 695,
+          "love": 159,
+          "anger": 275,
+          "fear": 224,
+          "surprise": 66
+        },
+        "exact_duplicate_rows_incl_first": 0,
+        "share_starting_i_feel_or_im_feeling": 0.4715,
+        "lowercase_only_share": 1.0
+      }
+    },
+    "samples": {
+      "sadness": [
+        "im feeling so lousy they tried to cheer me up during school time and during choir practice",
+        "i feel highly disadvantaged",
+        "i feel humiliated to introduce you to my colleagues as my wife",
+        "i feel so worthless during those times i was struggling finding work"
+      ],
+      "joy": [
+        "i feel im rather innocent in that respect",
+        "im feeling quite adventurous and tried out those drinks that i just normally read through the pages of pocketbooks",
+        "im feeling much more positive about the impending move",
+        "i feel like i spend most of my time over thinking and over analyzing pretty much everything"
+      ],
+      "love": [
+        "i mean fuck i feel like i was way more considerate with customers and concerned about appearance and sanitiation snoozel pm but fine",
+        "i remember a couple of years ago i was feeling romantic and dreamy and asked him wonder if we ll celebrate our th anniversary",
+        "im so going to end up feeling slutty and be like ah",
+        "im just feeling very delicate today"
+      ],
+      "anger": [
+        "i ve been feeling a bit cranky with the kids this week cranky baby whiny year old demanding preschooler so i wanted to stop and remember how blessed i really am",
+        "i feel frustrated sometimes with my mac lipsticks when i have to read names or open each of them to select shade",
+        "i feeling stressed",
+        "im feeling less annoyed with him"
+      ],
+      "fear": [
+        "i can feel the frantic beat of his heart but cookie s voice is surprisingly clear",
+        "i feel a little suspicious",
+        "i can t help but feeling weird when opening every closet in an apartment that somebody s still living in so i didn t",
+        "i guess being the good friend that he is he can not and will not allow me to go on with life feeling so distressed and confused"
+      ],
+      "surprise": [
+        "im feeling extraordinarily dazed and bewildered this arvo for no particular reason and my muscles all hurt even though i dont actually have any",
+        "i only feel curious impatient eager and confused",
+        "i feel a strange sense of legacy",
+        "i i have all the predictable feelings loki is that guy i know from many many other fandoms im not impressed with me for my loki feelings"
+      ]
+    }
+  }
+}

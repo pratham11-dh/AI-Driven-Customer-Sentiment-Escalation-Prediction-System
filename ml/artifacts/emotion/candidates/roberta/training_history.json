@@ -1,0 +1,113 @@
+{
+  "config": {
+    "base_model": "roberta-base",
+    "lr": 3e-05,
+    "epochs": 4,
+    "batch_size": 32,
+    "patience": 1,
+    "seed": 42,
+    "max_len": 128,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.06,
+    "loss": "BCEWithLogits + pos_weight=sqrt(neg/pos) capped 10",
+    "emotions": [
+      "anger",
+      "frustration",
+      "sadness",
+      "happiness",
+      "fear",
+      "confusion",
+      "neutral"
+    ],
+    "mapping": {
+      "anger": [
+        "anger",
+        "disgust"
+      ],
+      "frustration": [
+        "annoyance",
+        "disappointment",
+        "disapproval"
+      ],
+      "sadness": [
+        "sadness",
+        "grief",
+        "remorse"
+      ],
+      "happiness": [
+        "joy",
+        "amusement",
+        "excitement",
+        "gratitude",
+        "relief",
+        "optimism",
+        "admiration",
+        "love",
+        "pride"
+      ],
+      "fear": [
+        "fear",
+        "nervousness"
+      ],
+      "confusion": [
+        "confusion"
+      ],
+      "neutral": [
+        "neutral"
+      ]
+    },
+    "pos_weight": {
+      "anger": 3.888000011444092,
+      "frustration": 2.4110000133514404,
+      "sadness": 4.3460001945495605,
+      "happiness": 1.3200000524520874,
+      "fear": 7.066999912261963,
+      "confusion": 5.105999946594238,
+      "neutral": 1.2680000066757202
+    }
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss_weighted": 0.39306733461186355,
+      "val_loss_bce": 0.20954903960227966,
+      "val_macro_f1": 0.6689480036598369,
+      "val_micro_f1": 0.7444517276898586,
+      "val_macro_f1_at_0.5": 0.6386799472147632,
+      "val_macro_ap": 0.6887400729132968,
+      "epoch_seconds": 1348.5111849308014
+    },
+    {
+      "epoch": 2,
+      "train_loss_weighted": 0.2806113158316071,
+      "val_loss_bce": 0.22003360092639923,
+      "val_macro_f1": 0.6748342225240549,
+      "val_micro_f1": 0.74900322764382,
+      "val_macro_f1_at_0.5": 0.6346571208366873,
+      "val_macro_ap": 0.6992420724345679,
+      "epoch_seconds": 1152.3737218379974
+    },
+    {
+      "epoch": 3,
+      "train_loss_weighted": 0.2312290394084943,
+      "val_loss_bce": 0.21134963631629944,
+      "val_macro_f1": 0.6788499560221908,
+      "val_micro_f1": 0.7524674299249902,
+      "val_macro_f1_at_0.5": 0.6524332530046859,
+      "val_macro_ap": 0.7061096609914481,
+      "epoch_seconds": 1138.8615679740906
+    },
+    {
+      "epoch": 4,
+      "train_loss_weighted": 0.19080241762394468,
+      "val_loss_bce": 0.21456561982631683,
+      "val_macro_f1": 0.670158045550883,
+      "val_micro_f1": 0.7476745324586311,
+      "val_macro_f1_at_0.5": 0.6560070143449055,
+      "val_macro_ap": 0.698154363597388,
+      "epoch_seconds": 1084.3323669433594
+    }
+  ],
+  "best_epoch": 3,
+  "device": "mps"
+}

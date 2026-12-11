@@ -1,0 +1,113 @@
+{
+  "config": {
+    "base_model": "distilbert-base-uncased",
+    "lr": 5e-05,
+    "epochs": 4,
+    "batch_size": 32,
+    "patience": 1,
+    "seed": 42,
+    "max_len": 128,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.06,
+    "loss": "BCEWithLogits + pos_weight=sqrt(neg/pos) capped 10",
+    "emotions": [
+      "anger",
+      "frustration",
+      "sadness",
+      "happiness",
+      "fear",
+      "confusion",
+      "neutral"
+    ],
+    "mapping": {
+      "anger": [
+        "anger",
+        "disgust"
+      ],
+      "frustration": [
+        "annoyance",
+        "disappointment",
+        "disapproval"
+      ],
+      "sadness": [
+        "sadness",
+        "grief",
+        "remorse"
+      ],
+      "happiness": [
+        "joy",
+        "amusement",
+        "excitement",
+        "gratitude",
+        "relief",
+        "optimism",
+        "admiration",
+        "love",
+        "pride"
+      ],
+      "fear": [
+        "fear",
+        "nervousness"
+      ],
+      "confusion": [
+        "confusion"
+      ],
+      "neutral": [
+        "neutral"
+      ]
+    },
+    "pos_weight": {
+      "anger": 3.888000011444092,
+      "frustration": 2.4110000133514404,
+      "sadness": 4.3460001945495605,
+      "happiness": 1.3200000524520874,
+      "fear": 7.066999912261963,
+      "confusion": 5.105999946594238,
+      "neutral": 1.2680000066757202
+    }
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss_weighted": 0.38639777086707705,
+      "val_loss_bce": 0.20738466084003448,
+      "val_macro_f1": 0.664145791193081,
+      "val_micro_f1": 0.7408023664263265,
+      "val_macro_f1_at_0.5": 0.6501087190863242,
+      "val_macro_ap": 0.6876951133705745,
+      "epoch_seconds": 546.2263309955597
+    },
+    {
+      "epoch": 2,
+      "train_loss_weighted": 0.26347689696925175,
+      "val_loss_bce": 0.21210983395576477,
+      "val_macro_f1": 0.6677921670454406,
+      "val_micro_f1": 0.7448845504036042,
+      "val_macro_f1_at_0.5": 0.6503101186938357,
+      "val_macro_ap": 0.6944229564563512,
+      "epoch_seconds": 562.626965045929
+    },
+    {
+      "epoch": 3,
+      "train_loss_weighted": 0.1877949690291715,
+      "val_loss_bce": 0.2165953814983368,
+      "val_macro_f1": 0.6622876536953644,
+      "val_micro_f1": 0.7407338769458859,
+      "val_macro_f1_at_0.5": 0.6473535513722919,
+      "val_macro_ap": 0.6909355805585186,
+      "epoch_seconds": 544.9344871044159
+    },
+    {
+      "epoch": 4,
+      "train_loss_weighted": 0.12819206145099937,
+      "val_loss_bce": 0.23946355283260345,
+      "val_macro_f1": 0.6511416099331997,
+      "val_micro_f1": 0.7327239488117002,
+      "val_macro_f1_at_0.5": 0.6368968228104805,
+      "val_macro_ap": 0.6793563931071491,
+      "epoch_seconds": 542.9360630512238
+    }
+  ],
+  "best_epoch": 2,
+  "device": "mps"
+}

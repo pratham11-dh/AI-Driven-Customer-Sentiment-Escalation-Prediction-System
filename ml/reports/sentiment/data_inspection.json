@@ -1,0 +1,206 @@
+{
+  "source": "cardiffnlp/tweet_eval (config: sentiment), SemEval-2017 Task 4A",
+  "files": {
+    "train": {
+      "sha256": "884ed7990ba4058aa78372f5f9590db308c393820545d9c4f2363f5a2ea12fbf"
+    },
+    "validation": {
+      "sha256": "ba8e7513047d4991bcdcc0a22aaa70777e47b609f1b739da5117baf7893f3e56"
+    },
+    "test": {
+      "sha256": "f73aea52d43879223019e733b944780f7e9203ee32459ea006f554011379fcdf"
+    }
+  },
+  "splits": {
+    "train": {
+      "rows": 45615,
+      "columns": {
+        "text": "object",
+        "label": "int64"
+      },
+      "missing_values": {
+        "text": 0,
+        "label": 0
+      },
+      "empty_text": 0,
+      "label_values": [
+        0,
+        1,
+        2
+      ],
+      "class_counts": {
+        "negative": 7093,
+        "neutral": 20673,
+        "positive": 17849
+      },
+      "class_share": {
+        "negative": 0.1555,
+        "neutral": 0.4532,
+        "positive": 0.3913
+      },
+      "exact_duplicate_rows_incl_first": 54,
+      "normalised_duplicate_rows_incl_first": 209,
+      "normalised_duplicate_groups_with_conflicting_labels": 21,
+      "words": {
+        "mean": 19.2,
+        "max": 35
+      },
+      "distilbert_tokens_after_cleaning": {
+        "p50": 29,
+        "p95": 41,
+        "p99": 46,
+        "max": 84
+      },
+      "share_with_url_token": 0.0019,
+      "share_with_user_mention": 0.2884,
+      "share_with_emoji": 0.0,
+      "share_non_ascii": 0.0
+    },
+    "validation": {
+      "rows": 2000,
+      "columns": {
+        "text": "object",
+        "label": "int64"
+      },
+      "missing_values": {
+        "text": 0,
+        "label": 0
+      },
+      "empty_text": 0,
+      "label_values": [
+        0,
+        1,
+        2
+      ],
+      "class_counts": {
+        "negative": 312,
+        "neutral": 869,
+        "positive": 819
+      },
+      "class_share": {
+        "negative": 0.156,
+        "neutral": 0.4345,
+        "positive": 0.4095
+      },
+      "exact_duplicate_rows_incl_first": 0,
+      "normalised_duplicate_rows_incl_first": 0,
+      "normalised_duplicate_groups_with_conflicting_labels": 0,
+      "words": {
+        "mean": 19.4,
+        "max": 31
+      },
+      "distilbert_tokens_after_cleaning": {
+        "p50": 29,
+        "p95": 41,
+        "p99": 46,
+        "max": 60
+      },
+      "share_with_url_token": 0.0015,
+      "share_with_user_mention": 0.305,
+      "share_with_emoji": 0.0,
+      "share_non_ascii": 0.0
+    },
+    "test": {
+      "rows": 12284,
+      "columns": {
+        "text": "object",
+        "label": "int64"
+      },
+      "missing_values": {
+        "text": 0,
+        "label": 0
+      },
+      "empty_text": 0,
+      "label_values": [
+        0,
+        1,
+        2
+      ],
+      "class_counts": {
+        "negative": 3972,
+        "neutral": 5937,
+        "positive": 2375
+      },
+      "class_share": {
+        "negative": 0.3233,
+        "neutral": 0.4833,
+        "positive": 0.1933
+      },
+      "exact_duplicate_rows_incl_first": 0,
+      "normalised_duplicate_rows_incl_first": 16,
+      "normalised_duplicate_groups_with_conflicting_labels": 3,
+      "words": {
+        "mean": 14.9,
+        "max": 32
+      },
+      "distilbert_tokens_after_cleaning": {
+        "p50": 26,
+        "p95": 38,
+        "p99": 44,
+        "max": 74
+      },
+      "share_with_url_token": 0.014,
+      "share_with_user_mention": 0.3947,
+      "share_with_emoji": 0.0646,
+      "share_non_ascii": 0.2117
+    }
+  },
+  "cross_split_overlap_normalised": {
+    "train_in_validation": 10,
+    "train_in_test": 0,
+    "validation_in_test": 0
+  },
+  "random_samples_train": {
+    "negative": [
+      "\"#CNET - Just bought my 1st iPad, iPad3, feeling real burned, mad, about iPad4 so soon. Grrr. REALLY mad! Don't even care about mini now,\"",
+      "\"Mother's Day is coming like tomorrow or is it today? idk, but i didn't prepare anything for me's mom.\"",
+      "Can't believe I left my charger at Tia's. I have just under 50% until tomorrow, so in living on my IPod. You can only contact me via Twitter",
+      "If I didn't yell at someone about Taylor Swift or Kesha then the entire day was a waste. Try to be better tomorrow.",
+      "@user @user Nice Try - but why do you #LIE! (#Obama lies2) \"Planned Parenthood does not provide mammograms\"",
+      "Oh shit Nicki and Mikey gone be in the same room tomorrow I wonder if Mikey gone talk all that shit then #VMAs",
+      "Why does everything have to be compared with Muslims. At just 13% more non-Muslims eat meat than Muslims in India.",
+      "@user done and done! I haven't seen the last few episodes. I don't have Internet until Monday so I can't download them yet.",
+      "@user Deeply inspired by David Bowie - ashes to ashes and pink floyd, set the controls for the heart of the sun = depressing game\"",
+      "Ahhhh the next few weekends are going to be messy! First off - this saturday: Powder Room at the Gladstone Hotel...",
+      "I have the worst urge to watch Jurassic World for the 4th time in theaters someone make it stop",
+      "@user Comparing Sept 11th to Republicans. You don't think that's just a tad distasteful to the lives lost? What a jerk.",
+      "\"Bumpy road ... George Osborne - \"\"UK won't help with brigding loan to Greece\"\" according to The Guardian.",
+      "@user Girl Exactly But I\\u2019m Mad Because They Pushed Gotti Date Back! But Fuck All That NOVEMBER 23 RVA!  Shawty how you acting??",
+      "Gutted #MUFC have fell out with Real Madrid. No chance we'll sign Bale and Ramos in January now."
+    ],
+    "neutral": [
+      "@user @user @user  I think this is the motive of the Yakub's laywers for pursuing the case",
+      "@user From this performance it is obvious why David Miliband comes up 1st when you google Miliband! #onetowatch",
+      "@user @user We are actually playing on Saturday\\u002c January 19 - the week prior to the Senior Bowl.",
+      "David Wright and his best friend both ground out in the 9th",
+      "Gonna watch Seinfeld, smoke a joint, and pass the hell out before going back to work at 2 jobs again tomorrow. #adultshit",
+      "John kasich you may live. You dont have my support but you may live",
+      "@user @user I think not working closely with @user will hurt the brand, the beta has people buying &amp; intending on buying PS4's for Nov\"",
+      "he Charlie Hebdo shooting from January and the situation right now are 2 separate events. get it right.",
+      "FACT: The core of Carly Fiorina's support comes from people who knew nothing about her before 4:59 PM on Thursday. #CheckHerRecord",
+      "\"This day (26 Feb) in 1988 George Harrison received the award for \"\"Video Of The Year\"\" for \"\"When We Was Fab\"\".\"",
+      "Anonymous asked: Just realized while watchin fri-end that the youtube account that uploaded the video is...",
+      "@user of course\\u002c you get a 7th guy in there who says he likes \\\"\"\"\"that real heavy stuff like Iron Maiden and Judas Priest man yeah\\\"\"\"\" -.-\"",
+      "All the scalpers jizzed in their pants when they heard Tom Brady would be playing on Thursday night.",
+      "\"At US Open, the Dustin Johnson choke was Sunday. At Open Championship, it began on Saturday. At PGA Championship, it is starting Thursday\"",
+      "\"...bizarre rituals intended to bring about the end of the world, and now it looks like it may actually happen!\" - Kurt Cobain 1967-1993"
+    ],
+    "positive": [
+      "Kanye West was honored in a big way during Sunday night's MTV Video Music Awards by receiving the Michael Jackso...",
+      "Have you heard about Amazon Prime day? Don't miss it - July 15th! Yay! #ad #PrepForPrime @user #HappyPrimeDay",
+      "Houston peeps: Go see Rumours (Fleetwood Mac cover band from Los Angeles) at @user on Saturday.  You won't regret it.",
+      "I went to a Remembrance service today for the 1st time and can say it was so touching.",
+      "\"Thanks to Moomba, I've been cruising wi the Medicare since April 2011. Today I decided to finally go get it done! #abouttime\"",
+      "Leo's 1st Foo Fighters concert. 6hr round trip to see his Hero @user #foofighters. Thank you for the memories",
+      "TY @user for this good news! May Iran release our American prisoners very soon as well. #MerryChristmas to you",
+      "Galaxy Note 5 Event Scheduled for August 13:   It seems as though Samsung will be launching the Galaxy Note 5 ...",
+      "Every time I hear a Liverpudlian accent it reminds me of watching Brookside with Mum on a Sat teatime #MissThoseDays",
+      "Who wants to party with Tay and I Saturday night in Troy?! ;) for real though.....",
+      "@user For sure! Tuesday noon ET live on UND.com ... #Irish and Nebraska ... I know you'll be tuned in!",
+      "The goal-celebration I did when I scored my 2nd goal in the EL CLASICO last Sunday is dedicated to Ellai\\u002c my loved one.",
+      "I want to go to the Janet Jackson concert in January.",
+      "Guys video should be up at 20:00 PM its the 2nd part of Jurassic Park but its only a 7 min video its a Funny Momments Montage",
+      "Ctfuuu cus he bout it do yourself a favor and listen to black Friday by Kendrick and Cole Kendrick snapped fym"
+    ]
+  }
+}

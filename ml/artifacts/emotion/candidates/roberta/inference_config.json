@@ -1,0 +1,29 @@
+{
+  "emotions": [
+    "anger",
+    "frustration",
+    "sadness",
+    "happiness",
+    "fear",
+    "confusion",
+    "neutral"
+  ],
+  "thresholds": {
+    "anger": 0.5,
+    "frustration": 0.5,
+    "sadness": 0.5,
+    "happiness": 0.5,
+    "fear": 0.5,
+    "confusion": 0.5,
+    "neutral": 0.5
+  },
+  "primary_rule": "prob",
+  "max_len": 128,
+  "multi_label": true,
+  "output": "sigmoid probability per emotion",
+  "preprocessing": "ml.sentiment.text_preprocessing.clean_text (shared with Model 1)",
+  "base_model": "roberta-base",
+  "best_epoch": 3,
+  "torch": "2.12.0",
+  "transformers": "5.10.2"
+}

@@ -1,0 +1,148 @@
+{
+  "model": "distilbert-base-uncased fine-tuned on TweetEval sentiment",
+  "validation": {
+    "accuracy": 0.7405,
+    "macro_precision": 0.7185691661475645,
+    "macro_recall": 0.7408042613738816,
+    "macro_f1": 0.7266096607682154,
+    "weighted_precision": 0.7440374836904053,
+    "weighted_recall": 0.7405,
+    "weighted_f1": 0.7395636409164058,
+    "per_class": {
+      "negative": {
+        "precision": 0.6222826086956522,
+        "recall": 0.7339743589743589,
+        "f1": 0.6735294117647059,
+        "support": 312
+      },
+      "neutral": {
+        "precision": 0.7609561752988048,
+        "recall": 0.6593785960874569,
+        "f1": 0.7065351418002466,
+        "support": 869
+      },
+      "positive": {
+        "precision": 0.7724687144482366,
+        "recall": 0.8290598290598291,
+        "f1": 0.7997644287396938,
+        "support": 819
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "negative",
+        "neutral",
+        "positive"
+      ],
+      "rows_true_cols_pred": [
+        [
+          229,
+          67,
+          16
+        ],
+        [
+          112,
+          573,
+          184
+        ],
+        [
+          27,
+          113,
+          679
+        ]
+      ]
+    },
+    "report_text": "              precision    recall  f1-score   support\n\n    negative     0.6223    0.7340    0.6735       312\n     neutral     0.7610    0.6594    0.7065       869\n    positive     0.7725    0.8291    0.7998       819\n\n    accuracy                         0.7405      2000\n   macro avg     0.7186    0.7408    0.7266      2000\nweighted avg     0.7440    0.7405    0.7396      2000\n"
+  },
+  "test": {
+    "accuracy": 0.6814555519374796,
+    "macro_precision": 0.6716944169010741,
+    "macro_recall": 0.704184812512441,
+    "macro_f1": 0.6823685280281998,
+    "weighted_precision": 0.6897921584816906,
+    "weighted_recall": 0.6814555519374796,
+    "weighted_f1": 0.6801588317049191,
+    "per_class": {
+      "negative": {
+        "precision": 0.6706092390091497,
+        "recall": 0.7565458207452165,
+        "f1": 0.7109901810008281,
+        "support": 3972
+      },
+      "neutral": {
+        "precision": 0.7345932621199671,
+        "recall": 0.6023244062657908,
+        "f1": 0.6619157797316058,
+        "support": 5937
+      },
+      "positive": {
+        "precision": 0.6098807495741057,
+        "recall": 0.7536842105263157,
+        "f1": 0.6741996233521658,
+        "support": 2375
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "negative",
+        "neutral",
+        "positive"
+      ],
+      "rows_true_cols_pred": [
+        [
+          3005,
+          809,
+          158
+        ],
+        [
+          1374,
+          3576,
+          987
+        ],
+        [
+          102,
+          483,
+          1790
+        ]
+      ]
+    },
+    "report_text": "              precision    recall  f1-score   support\n\n    negative     0.6706    0.7565    0.7110      3972\n     neutral     0.7346    0.6023    0.6619      5937\n    positive     0.6099    0.7537    0.6742      2375\n\n    accuracy                         0.6815     12284\n   macro avg     0.6717    0.7042    0.6824     12284\nweighted avg     0.6898    0.6815    0.6802     12284\n"
+  },
+  "test_confidence_vs_accuracy": [
+    {
+      "confidence_range": "0.0-0.5",
+      "n": 550,
+      "accuracy": 0.43272727272727274
+    },
+    {
+      "confidence_range": "0.5-0.7",
+      "n": 3178,
+      "accuracy": 0.5311516677155443
+    },
+    {
+      "confidence_range": "0.7-0.9",
+      "n": 4252,
+      "accuracy": 0.6540451552210724
+    },
+    {
+      "confidence_range": "0.9-1.0",
+      "n": 4304,
+      "accuracy": 0.8513011152416357
+    }
+  ],
+  "cpu_latency_single_message": {
+    "device": "cpu",
+    "machine": "arm64",
+    "torch_threads": 4,
+    "n": 200,
+    "p50_ms": 11.77,
+    "p95_ms": 14.0,
+    "mean_ms": 12.0
+  },
+  "baseline_tfidf_logreg": {
+    "validation_macro_f1": 0.6755787437332669,
+    "test_macro_f1": 0.6278083730798248,
+    "test_accuracy": 0.6297622924128948,
+    "test_macro_recall": 0.637425213125657
+  }
+}

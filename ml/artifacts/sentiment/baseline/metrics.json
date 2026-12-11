@@ -1,0 +1,215 @@
+{
+  "model": "tfidf+logreg",
+  "selected_config": {
+    "C": 1.0,
+    "class_weight": "balanced",
+    "char_ngrams": true
+  },
+  "grid_results": [
+    {
+      "val_macro_f1": 0.5985666110731023,
+      "C": 0.5,
+      "class_weight": "None",
+      "char_ngrams": false
+    },
+    {
+      "val_macro_f1": 0.6545274960272907,
+      "C": 0.5,
+      "class_weight": "None",
+      "char_ngrams": true
+    },
+    {
+      "val_macro_f1": 0.6239901789757903,
+      "C": 0.5,
+      "class_weight": "balanced",
+      "char_ngrams": false
+    },
+    {
+      "val_macro_f1": 0.6697142505714481,
+      "C": 0.5,
+      "class_weight": "balanced",
+      "char_ngrams": true
+    },
+    {
+      "val_macro_f1": 0.6296234015094763,
+      "C": 1.0,
+      "class_weight": "None",
+      "char_ngrams": false
+    },
+    {
+      "val_macro_f1": 0.6607849157059619,
+      "C": 1.0,
+      "class_weight": "None",
+      "char_ngrams": true
+    },
+    {
+      "val_macro_f1": 0.6384609347474505,
+      "C": 1.0,
+      "class_weight": "balanced",
+      "char_ngrams": false
+    },
+    {
+      "val_macro_f1": 0.6755787437332669,
+      "C": 1.0,
+      "class_weight": "balanced",
+      "char_ngrams": true
+    },
+    {
+      "val_macro_f1": 0.6329778326805974,
+      "C": 2.0,
+      "class_weight": "None",
+      "char_ngrams": false
+    },
+    {
+      "val_macro_f1": 0.6615723217751664,
+      "C": 2.0,
+      "class_weight": "None",
+      "char_ngrams": true
+    },
+    {
+      "val_macro_f1": 0.6433107930857541,
+      "C": 2.0,
+      "class_weight": "balanced",
+      "char_ngrams": false
+    },
+    {
+      "val_macro_f1": 0.6714479710628002,
+      "C": 2.0,
+      "class_weight": "balanced",
+      "char_ngrams": true
+    },
+    {
+      "val_macro_f1": 0.6376694347472077,
+      "C": 4.0,
+      "class_weight": "None",
+      "char_ngrams": false
+    },
+    {
+      "val_macro_f1": 0.6595699941174432,
+      "C": 4.0,
+      "class_weight": "None",
+      "char_ngrams": true
+    },
+    {
+      "val_macro_f1": 0.6479736270456344,
+      "C": 4.0,
+      "class_weight": "balanced",
+      "char_ngrams": false
+    },
+    {
+      "val_macro_f1": 0.6689502480095983,
+      "C": 4.0,
+      "class_weight": "balanced",
+      "char_ngrams": true
+    }
+  ],
+  "validation": {
+    "accuracy": 0.696,
+    "macro_precision": 0.6666833740629595,
+    "macro_recall": 0.6954390546162698,
+    "macro_f1": 0.6755787437332669,
+    "weighted_precision": 0.7094232118469002,
+    "weighted_recall": 0.696,
+    "weighted_f1": 0.6995948621804924,
+    "per_class": {
+      "negative": {
+        "precision": 0.5035128805620609,
+        "recall": 0.6891025641025641,
+        "f1": 0.5818673883626523,
+        "support": 312
+      },
+      "neutral": {
+        "precision": 0.7217280813214739,
+        "recall": 0.6536248561565017,
+        "f1": 0.6859903381642513,
+        "support": 869
+      },
+      "positive": {
+        "precision": 0.7748091603053435,
+        "recall": 0.7435897435897436,
+        "f1": 0.7588785046728972,
+        "support": 819
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "negative",
+        "neutral",
+        "positive"
+      ],
+      "rows_true_cols_pred": [
+        [
+          215,
+          69,
+          28
+        ],
+        [
+          152,
+          568,
+          149
+        ],
+        [
+          60,
+          150,
+          609
+        ]
+      ]
+    },
+    "report_text": "              precision    recall  f1-score   support\n\n    negative     0.5035    0.6891    0.5819       312\n     neutral     0.7217    0.6536    0.6860       869\n    positive     0.7748    0.7436    0.7589       819\n\n    accuracy                         0.6960      2000\n   macro avg     0.6667    0.6954    0.6756      2000\nweighted avg     0.7094    0.6960    0.6996      2000\n"
+  },
+  "test": {
+    "accuracy": 0.6297622924128948,
+    "macro_precision": 0.6228058480308473,
+    "macro_recall": 0.637425213125657,
+    "macro_f1": 0.6278083730798248,
+    "weighted_precision": 0.6345385488333847,
+    "weighted_recall": 0.6297622924128948,
+    "weighted_f1": 0.6295101294992739,
+    "per_class": {
+      "negative": {
+        "precision": 0.5982551799345692,
+        "recall": 0.6905840886203424,
+        "f1": 0.641112539441393,
+        "support": 3972
+      },
+      "neutral": {
+        "precision": 0.6742746615087041,
+        "recall": 0.5871652349671551,
+        "f1": 0.6277122535338076,
+        "support": 5937
+      },
+      "positive": {
+        "precision": 0.5958877026492685,
+        "recall": 0.6345263157894737,
+        "f1": 0.6146003262642741,
+        "support": 2375
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "negative",
+        "neutral",
+        "positive"
+      ],
+      "rows_true_cols_pred": [
+        [
+          2743,
+          1038,
+          191
+        ],
+        [
+          1620,
+          3486,
+          831
+        ],
+        [
+          222,
+          646,
+          1507
+        ]
+      ]
+    },
+    "report_text": "              precision    recall  f1-score   support\n\n    negative     0.5983    0.6906    0.6411      3972\n     neutral     0.6743    0.5872    0.6277      5937\n    positive     0.5959    0.6345    0.6146      2375\n\n    accuracy                         0.6298     12284\n   macro avg     0.6228    0.6374    0.6278     12284\nweighted avg     0.6345    0.6298    0.6295     12284\n"
+  },
+  "batch_inference_ms_per_message_cpu": 0.11385814205473649
+}

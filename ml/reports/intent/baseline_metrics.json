@@ -1,0 +1,698 @@
+{
+  "model": "tfidf(word1-2 + char2-5) + logreg",
+  "selected": {
+    "C": 16.0,
+    "class_weight": "balanced"
+  },
+  "grid": [
+    {
+      "val_macro_f1": 0.9923210409713729,
+      "C": 1.0,
+      "class_weight": "None"
+    },
+    {
+      "val_macro_f1": 0.9919833405898526,
+      "C": 1.0,
+      "class_weight": "balanced"
+    },
+    {
+      "val_macro_f1": 0.9934324883981348,
+      "C": 4.0,
+      "class_weight": "None"
+    },
+    {
+      "val_macro_f1": 0.9927644189439802,
+      "C": 4.0,
+      "class_weight": "balanced"
+    },
+    {
+      "val_macro_f1": 0.9926769436405393,
+      "C": 16.0,
+      "class_weight": "None"
+    },
+    {
+      "val_macro_f1": 0.9936538183162306,
+      "C": 16.0,
+      "class_weight": "balanced"
+    }
+  ],
+  "validation": {
+    "n": 4696,
+    "accuracy": 0.9931856899488927,
+    "macro_precision": 0.9941676426450147,
+    "macro_recall": 0.9931851454226038,
+    "macro_f1": 0.9936538183162306,
+    "weighted_precision": 0.9932218652216611,
+    "weighted_recall": 0.9931856899488927,
+    "weighted_f1": 0.9931871230384427,
+    "per_intent": {
+      "refund_request": {
+        "precision": 0.9960079840319361,
+        "recall": 0.998,
+        "f1": 0.997002997002997,
+        "support": 500
+      },
+      "order_cancellation": {
+        "precision": 0.9957446808510638,
+        "recall": 0.9957446808510638,
+        "f1": 0.9957446808510638,
+        "support": 235
+      },
+      "order_tracking": {
+        "precision": 1.0,
+        "recall": 0.9724770642201835,
+        "f1": 0.986046511627907,
+        "support": 218
+      },
+      "payment_issue": {
+        "precision": 0.9979879275653923,
+        "recall": 0.992,
+        "f1": 0.9949849548645938,
+        "support": 500
+      },
+      "product_complaint": {
+        "precision": 0.9939393939393939,
+        "recall": 1.0,
+        "f1": 0.9969604863221885,
+        "support": 164
+      },
+      "technical_support": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 164
+      },
+      "account_access": {
+        "precision": 0.9899598393574297,
+        "recall": 0.986,
+        "f1": 0.9879759519038076,
+        "support": 500
+      },
+      "subscription_issue": {
+        "precision": 0.9979919678714859,
+        "recall": 0.994,
+        "f1": 0.9959919839679359,
+        "support": 500
+      },
+      "delivery_issue": {
+        "precision": 0.9900793650793651,
+        "recall": 0.998,
+        "f1": 0.9940239043824701,
+        "support": 500
+      },
+      "general_inquiry": {
+        "precision": 0.9920159680638723,
+        "recall": 0.994,
+        "f1": 0.993006993006993,
+        "support": 500
+      },
+      "return_replacement": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 415
+      },
+      "other": {
+        "precision": 0.9762845849802372,
+        "recall": 0.988,
+        "f1": 0.9821073558648111,
+        "support": 500
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "refund_request",
+        "order_cancellation",
+        "order_tracking",
+        "payment_issue",
+        "product_complaint",
+        "technical_support",
+        "account_access",
+        "subscription_issue",
+        "delivery_issue",
+        "general_inquiry",
+        "return_replacement",
+        "other"
+      ],
+      "rows_true_cols_pred": [
+        [
+          499,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          234,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          212,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          3
+        ],
+        [
+          2,
+          0,
+          0,
+          496,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          164,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          164,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          493,
+          1,
+          0,
+          1,
+          0,
+          5
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          497,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          499,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          497,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          415,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          3,
+          0,
+          1,
+          1,
+          0,
+          494
+        ]
+      ]
+    },
+    "report_text": "                    precision    recall  f1-score   support\n\n    refund_request     0.9960    0.9980    0.9970       500\norder_cancellation     0.9957    0.9957    0.9957       235\n    order_tracking     1.0000    0.9725    0.9860       218\n     payment_issue     0.9980    0.9920    0.9950       500\n product_complaint     0.9939    1.0000    0.9970       164\n technical_support     1.0000    1.0000    1.0000       164\n    account_access     0.9900    0.9860    0.9880       500\nsubscription_issue     0.9980    0.9940    0.9960       500\n    delivery_issue     0.9901    0.9980    0.9940       500\n   general_inquiry     0.9920    0.9940    0.9930       500\nreturn_replacement     1.0000    1.0000    1.0000       415\n             other     0.9763    0.9880    0.9821       500\n\n          accuracy                         0.9932      4696\n         macro avg     0.9942    0.9932    0.9937      4696\n      weighted avg     0.9932    0.9932    0.9932      4696\n"
+  },
+  "test": {
+    "n": 6737,
+    "accuracy": 0.9928751669882737,
+    "macro_precision": 0.991014003663481,
+    "macro_recall": 0.9931516869090687,
+    "macro_f1": 0.9920439582383548,
+    "weighted_precision": 0.9929149210002822,
+    "weighted_recall": 0.9928751669882737,
+    "weighted_f1": 0.9928709941407936,
+    "per_intent": {
+      "refund_request": {
+        "precision": 0.9920212765957447,
+        "recall": 0.979002624671916,
+        "f1": 0.9854689564068693,
+        "support": 381
+      },
+      "order_cancellation": {
+        "precision": 0.972972972972973,
+        "recall": 1.0,
+        "f1": 0.9863013698630136,
+        "support": 216
+      },
+      "order_tracking": {
+        "precision": 0.9946666666666667,
+        "recall": 0.979002624671916,
+        "f1": 0.9867724867724867,
+        "support": 381
+      },
+      "payment_issue": {
+        "precision": 0.9949811794228356,
+        "recall": 0.99125,
+        "f1": 0.9931120851596744,
+        "support": 800
+      },
+      "product_complaint": {
+        "precision": 0.9897435897435898,
+        "recall": 1.0,
+        "f1": 0.9948453608247423,
+        "support": 193
+      },
+      "technical_support": {
+        "precision": 0.9835164835164835,
+        "recall": 1.0,
+        "f1": 0.9916897506925207,
+        "support": 179
+      },
+      "account_access": {
+        "precision": 0.9911949685534591,
+        "recall": 0.985,
+        "f1": 0.9880877742946709,
+        "support": 800
+      },
+      "subscription_issue": {
+        "precision": 0.9961290322580645,
+        "recall": 0.9935649935649936,
+        "f1": 0.9948453608247423,
+        "support": 777
+      },
+      "delivery_issue": {
+        "precision": 0.9937733499377335,
+        "recall": 0.9975,
+        "f1": 0.9956331877729258,
+        "support": 800
+      },
+      "general_inquiry": {
+        "precision": 1.0,
+        "recall": 0.9925,
+        "f1": 0.9962358845671268,
+        "support": 800
+      },
+      "return_replacement": {
+        "precision": 0.9967320261437909,
+        "recall": 1.0,
+        "f1": 0.9983633387888707,
+        "support": 610
+      },
+      "other": {
+        "precision": 0.9864364981504316,
+        "recall": 1.0,
+        "f1": 0.9931719428926132,
+        "support": 800
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "refund_request",
+        "order_cancellation",
+        "order_tracking",
+        "payment_issue",
+        "product_complaint",
+        "technical_support",
+        "account_access",
+        "subscription_issue",
+        "delivery_issue",
+        "general_inquiry",
+        "return_replacement",
+        "other"
+      ],
+      "rows_true_cols_pred": [
+        [
+          373,
+          3,
+          1,
+          2,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          216,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          373,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          5
+        ],
+        [
+          2,
+          0,
+          0,
+          793,
+          1,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          193,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          179,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          788,
+          3,
+          4,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          4,
+          772,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          798,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          2,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          794,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          610,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          800
+        ]
+      ]
+    },
+    "report_text": "                    precision    recall  f1-score   support\n\n    refund_request     0.9920    0.9790    0.9855       381\norder_cancellation     0.9730    1.0000    0.9863       216\n    order_tracking     0.9947    0.9790    0.9868       381\n     payment_issue     0.9950    0.9912    0.9931       800\n product_complaint     0.9897    1.0000    0.9948       193\n technical_support     0.9835    1.0000    0.9917       179\n    account_access     0.9912    0.9850    0.9881       800\nsubscription_issue     0.9961    0.9936    0.9948       777\n    delivery_issue     0.9938    0.9975    0.9956       800\n   general_inquiry     1.0000    0.9925    0.9962       800\nreturn_replacement     0.9967    1.0000    0.9984       610\n             other     0.9864    1.0000    0.9932       800\n\n          accuracy                         0.9929      6737\n         macro avg     0.9910    0.9932    0.9920      6737\n      weighted avg     0.9929    0.9929    0.9929      6737\n"
+  },
+  "test_by_source": {
+    "banking77": {
+      "n": 598,
+      "accuracy": 0.9615384615384616,
+      "macro_f1": 0.962976786330478,
+      "weighted_f1": 0.974391517550649
+    },
+    "bitext_cs": {
+      "n": 1767,
+      "accuracy": 0.9988681380871534,
+      "macro_f1": 0.9988481731490411,
+      "weighted_f1": 0.9988684564346859
+    },
+    "bitext_ecom": {
+      "n": 2819,
+      "accuracy": 0.9964526427811281,
+      "macro_f1": 0.9962827581411873,
+      "weighted_f1": 0.9971628821546297
+    },
+    "bitext_media": {
+      "n": 663,
+      "accuracy": 0.9924585218702866,
+      "macro_f1": 0.9962149886449659,
+      "weighted_f1": 0.996214988644966
+    },
+    "clinc150": {
+      "n": 890,
+      "accuracy": 0.9910112359550561,
+      "macro_f1": 0.9607596453390846,
+      "weighted_f1": 0.9920139365692238
+    },
+    "natural_text_subset": {
+      "n": 1488,
+      "accuracy": 0.9791666666666666,
+      "macro_precision": 0.9855446297245789,
+      "macro_recall": 0.9154998231797716,
+      "macro_f1": 0.9462162794227575,
+      "weighted_precision": 0.9884449361803685,
+      "weighted_recall": 0.9791666666666666,
+      "weighted_f1": 0.9832918466572325,
+      "per_intent": {
+        "refund_request": {
+          "precision": 0.9605263157894737,
+          "recall": 0.9125,
+          "f1": 0.9358974358974359,
+          "support": 80
+        },
+        "order_cancellation": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 0
+        },
+        "order_tracking": {
+          "precision": 1.0,
+          "recall": 0.7333333333333333,
+          "f1": 0.8461538461538461,
+          "support": 30
+        },
+        "payment_issue": {
+          "precision": 0.9948051948051948,
+          "recall": 0.9845758354755784,
+          "f1": 0.9896640826873385,
+          "support": 389
+        },
+        "product_complaint": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 0
+        },
+        "technical_support": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 0
+        },
+        "account_access": {
+          "precision": 0.9835164835164835,
+          "recall": 0.9470899470899471,
+          "f1": 0.9649595687331537,
+          "support": 189
+        },
+        "subscription_issue": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 0
+        },
+        "delivery_issue": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 0
+        },
+        "general_inquiry": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 0
+        },
+        "return_replacement": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 0
+        },
+        "other": {
+          "precision": 0.9888751545117429,
+          "recall": 1.0,
+          "f1": 0.9944064636420137,
+          "support": 800
+        }
+      }
+    }
+  },
+  "batch_ms_per_message_cpu": 0.05017084147247372
+}

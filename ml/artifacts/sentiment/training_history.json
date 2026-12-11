@@ -1,0 +1,55 @@
+{
+  "config": {
+    "lr": 5e-05,
+    "class_weighting": "sqrt",
+    "epochs": 4,
+    "batch_size": 32,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.06,
+    "patience": 1,
+    "seed": 42,
+    "run_name": "distilbert-final",
+    "base_model": "distilbert-base-uncased",
+    "max_len": 128,
+    "device": "mps"
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.7232537914366158,
+      "val_loss": 0.6611947016716003,
+      "val_accuracy": 0.697,
+      "val_macro_f1": 0.6843225566774751,
+      "val_macro_recall": 0.7253656446694422,
+      "epoch_seconds": 714.1631171703339
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.4900137604366197,
+      "val_loss": 0.6225765447616577,
+      "val_accuracy": 0.7405,
+      "val_macro_f1": 0.7266096607682154,
+      "val_macro_recall": 0.7408042613738816,
+      "epoch_seconds": 723.5020740032196
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.2897877528603318,
+      "val_loss": 0.7889826936721802,
+      "val_accuracy": 0.726,
+      "val_macro_f1": 0.7091827228333111,
+      "val_macro_recall": 0.7141990686294483,
+      "epoch_seconds": 725.523900270462
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.15663475575598163,
+      "val_loss": 1.017753828048706,
+      "val_accuracy": 0.726,
+      "val_macro_f1": 0.7124885769061193,
+      "val_macro_recall": 0.7155920731870099,
+      "epoch_seconds": 816.3962569236755
+    }
+  ],
+  "best_epoch": 2
+}

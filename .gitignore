@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.pyc
+ml/.venv/
+.pytest_cache/
+
+# Data: raw and processed datasets are re-created by scripts, never committed
+data/raw/
+data/processed/
+
+# Large model weights (re-create with the training command, or store in MLflow/object storage)
+ml/artifacts/**/*.safetensors
+ml/artifacts/**/*.joblib
+
+# MLflow local store and logs
+ml/mlflow.db
+ml/mlruns/
+mlruns/
+ml/logs/
+.DS_Store
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Model weights and pickles (2.7 GB; re-create with the training commands)
+ml/artifacts/**/*.bin
+ml/artifacts/**/*.pt
+ml/artifacts/**/*.pkl
+ml/artifacts/**/*.ubj
+
+# Local app database, signing key and demo chats
+data/app/
+
+# Colab/Kaggle upload bundles (copies of data and code)
+colab/convo_intel_intent_bundle/
+colab/*.zip
+
+# Older separate prototype and local tool folders
+complaint-esc/
+.github/modernize/
+.env
+.env.*
+*.log
+frontend/*.tsbuildinfo
+

@@ -1,0 +1,13 @@
+torch==2.12.0
+transformers==5.10.2
+tokenizers==0.22.2
+safetensors==0.8.0
+scikit-learn==1.7.2
+pandas==2.3.3
+pyarrow==24.0.0
+numpy==2.3.2
+mlflow==3.18.0
+emoji==2.16.0
+joblib==1.5.2
+matplotlib==3.10.9
+pytest==9.2.0

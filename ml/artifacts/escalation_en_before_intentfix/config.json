@@ -1,0 +1,533 @@
+{
+  "selected_model": "xgboost",
+  "selection_rule": "highest validation PR-AUC; XGBoost kept if within 0.01",
+  "candidates": {
+    "logreg": {
+      "best_params": {
+        "C": 0.01
+      },
+      "cv_pr_auc": 0.11462653102246559,
+      "cv_all": [
+        {
+          "cv_pr_auc": 0.11462653102246559,
+          "params": {
+            "C": 0.01
+          }
+        },
+        {
+          "cv_pr_auc": 0.11272619928490613,
+          "params": {
+            "C": 0.1
+          }
+        },
+        {
+          "cv_pr_auc": 0.11235487840783491,
+          "params": {
+            "C": 1.0
+          }
+        },
+        {
+          "cv_pr_auc": 0.11232252627168374,
+          "params": {
+            "C": 10.0
+          }
+        }
+      ],
+      "val_pr_auc": 0.03635905959935285,
+      "val_roc_auc": 0.7172785606390439,
+      "fit_minutes": 0.05338085095087687
+    },
+    "random_forest": {
+      "best_params": {
+        "min_samples_leaf": 50,
+        "max_features": "sqrt",
+        "max_depth": 10
+      },
+      "cv_pr_auc": 0.11909898309781108,
+      "cv_all": [
+        {
+          "cv_pr_auc": 0.11909898309781108,
+          "params": {
+            "min_samples_leaf": 50,
+            "max_features": "sqrt",
+            "max_depth": 10
+          }
+        },
+        {
+          "cv_pr_auc": 0.11186873441591502,
+          "params": {
+            "min_samples_leaf": 20,
+            "max_features": 0.3,
+            "max_depth": 16
+          }
+        },
+        {
+          "cv_pr_auc": 0.11771137721159577,
+          "params": {
+            "min_samples_leaf": 5,
+            "max_features": "sqrt",
+            "max_depth": 6
+          }
+        },
+        {
+          "cv_pr_auc": 0.10719319393567595,
+          "params": {
+            "min_samples_leaf": 5,
+            "max_features": "sqrt",
+            "max_depth": null
+          }
+        },
+        {
+          "cv_pr_auc": 0.11573485048765772,
+          "params": {
+            "min_samples_leaf": 50,
+            "max_features": 0.3,
+            "max_depth": 10
+          }
+        },
+        {
+          "cv_pr_auc": 0.1133113922278822,
+          "params": {
+            "min_samples_leaf": 5,
+            "max_features": 0.3,
+            "max_depth": 10
+          }
+        },
+        {
+          "cv_pr_auc": 0.11457945551690389,
+          "params": {
+            "min_samples_leaf": 20,
+            "max_features": "sqrt",
+            "max_depth": 16
+          }
+        },
+        {
+          "cv_pr_auc": 0.11688313139281639,
+          "params": {
+            "min_samples_leaf": 20,
+            "max_features": "sqrt",
+            "max_depth": 6
+          }
+        }
+      ],
+      "val_pr_auc": 0.03291920510042394,
+      "val_roc_auc": 0.7241548494925056,
+      "fit_minutes": 7.1395495136578875
+    },
+    "xgboost": {
+      "best_params": {
+        "subsample": 0.9,
+        "reg_lambda": 5.0,
+        "n_estimators": 400,
+        "min_child_weight": 20,
+        "max_depth": 3,
+        "learning_rate": 0.06,
+        "colsample_bytree": 0.9
+      },
+      "cv_pr_auc": 0.12338569333476616,
+      "cv_all": [
+        {
+          "cv_pr_auc": 0.10069884130622844,
+          "params": {
+            "subsample": 0.9,
+            "reg_lambda": 5.0,
+            "n_estimators": 700,
+            "min_child_weight": 5,
+            "max_depth": 6,
+            "learning_rate": 0.1,
+            "colsample_bytree": 0.9
+          }
+        },
+        {
+          "cv_pr_auc": 0.11421996079093524,
+          "params": {
+            "subsample": 0.7,
+            "reg_lambda": 1.0,
+            "n_estimators": 400,
+            "min_child_weight": 1,
+            "max_depth": 3,
+            "learning_rate": 0.1,
+            "colsample_bytree": 0.6
+          }
+        },
+        {
+          "cv_pr_auc": 0.11356160833384818,
+          "params": {
+            "subsample": 0.9,
+            "reg_lambda": 1.0,
+            "n_estimators": 400,
+            "min_child_weight": 5,
+            "max_depth": 4,
+            "learning_rate": 0.1,
+            "colsample_bytree": 0.9
+          }
+        },
+        {
+          "cv_pr_auc": 0.11319977709979123,
+          "params": {
+            "subsample": 0.9,
+            "reg_lambda": 1.0,
+            "n_estimators": 700,
+            "min_child_weight": 20,
+            "max_depth": 6,
+            "learning_rate": 0.03,
+            "colsample_bytree": 0.9
+          }
+        },
+        {
+          "cv_pr_auc": 0.1144629729090397,
+          "params": {
+            "subsample": 0.7,
+            "reg_lambda": 1.0,
+            "n_estimators": 200,
+            "min_child_weight": 1,
+            "max_depth": 6,
+            "learning_rate": 0.03,
+            "colsample_bytree": 0.6
+          }
+        },
+        {
+          "cv_pr_auc": 0.12100558465571767,
+          "params": {
+            "subsample": 0.7,
+            "reg_lambda": 1.0,
+            "n_estimators": 400,
+            "min_child_weight": 5,
+            "max_depth": 3,
+            "learning_rate": 0.06,
+            "colsample_bytree": 0.9
+          }
+        },
+        {
+          "cv_pr_auc": 0.11307663611647248,
+          "params": {
+            "subsample": 0.9,
+            "reg_lambda": 1.0,
+            "n_estimators": 200,
+            "min_child_weight": 1,
+            "max_depth": 6,
+            "learning_rate": 0.06,
+            "colsample_bytree": 0.6
+          }
+        },
+        {
+          "cv_pr_auc": 0.1177037089420672,
+          "params": {
+            "subsample": 0.9,
+            "reg_lambda": 5.0,
+            "n_estimators": 700,
+            "min_child_weight": 5,
+            "max_depth": 3,
+            "learning_rate": 0.06,
+            "colsample_bytree": 0.6
+          }
+        },
+        {
+          "cv_pr_auc": 0.12114874227076566,
+          "params": {
+            "subsample": 0.9,
+            "reg_lambda": 5.0,
+            "n_estimators": 200,
+            "min_child_weight": 5,
+            "max_depth": 3,
+            "learning_rate": 0.1,
+            "colsample_bytree": 0.6
+          }
+        },
+        {
+          "cv_pr_auc": 0.11791690179687957,
+          "params": {
+            "subsample": 0.9,
+            "reg_lambda": 1.0,
+            "n_estimators": 200,
+            "min_child_weight": 20,
+            "max_depth": 4,
+            "learning_rate": 0.1,
+            "colsample_bytree": 0.6
+          }
+        },
+        {
+          "cv_pr_auc": 0.1116833459468517,
+          "params": {
+            "subsample": 0.9,
+            "reg_lambda": 1.0,
+            "n_estimators": 400,
+            "min_child_weight": 20,
+            "max_depth": 4,
+            "learning_rate": 0.1,
+            "colsample_bytree": 0.9
+          }
+        },
+        {
+          "cv_pr_auc": 0.1150251919313966,
+          "params": {
+            "subsample": 0.9,
+            "reg_lambda": 1.0,
+            "n_estimators": 400,
+            "min_child_weight": 20,
+            "max_depth": 4,
+            "learning_rate": 0.1,
+            "colsample_bytree": 0.6
+          }
+        },
+        {
+          "cv_pr_auc": 0.11443416924337017,
+          "params": {
+            "subsample": 0.9,
+            "reg_lambda": 1.0,
+            "n_estimators": 700,
+            "min_child_weight": 20,
+            "max_depth": 3,
+            "learning_rate": 0.1,
+            "colsample_bytree": 0.6
+          }
+        },
+        {
+          "cv_pr_auc": 0.10734926601435328,
+          "params": {
+            "subsample": 0.9,
+            "reg_lambda": 1.0,
+            "n_estimators": 700,
+            "min_child_weight": 1,
+            "max_depth": 6,
+            "learning_rate": 0.03,
+            "colsample_bytree": 0.6
+          }
+        },
+        {
+          "cv_pr_auc": 0.12338569333476616,
+          "params": {
+            "subsample": 0.9,
+            "reg_lambda": 5.0,
+            "n_estimators": 400,
+            "min_child_weight": 20,
+            "max_depth": 3,
+            "learning_rate": 0.06,
+            "colsample_bytree": 0.9
+          }
+        },
+        {
+          "cv_pr_auc": 0.12022450924508188,
+          "params": {
+            "subsample": 0.9,
+            "reg_lambda": 5.0,
+            "n_estimators": 400,
+            "min_child_weight": 20,
+            "max_depth": 3,
+            "learning_rate": 0.1,
+            "colsample_bytree": 0.6
+          }
+        }
+      ],
+      "val_pr_auc": 0.0322090746667929,
+      "val_roc_auc": 0.7300360425400357,
+      "fit_minutes": 1.5474285721778869
+    }
+  },
+  "features": [
+    "sent_neg_mean",
+    "sent_neg_max",
+    "sent_neg_last",
+    "sent_pos_mean",
+    "neg_msg_count",
+    "neg_msg_share",
+    "neg_streak_at_end",
+    "sent_neg_trend",
+    "emo_anger_mean",
+    "emo_anger_max",
+    "emo_frustration_mean",
+    "emo_frustration_max",
+    "emo_confusion_mean",
+    "emo_confusion_max",
+    "emo_sadness_mean",
+    "emo_sadness_max",
+    "emo_fear_mean",
+    "emo_fear_max",
+    "emo_anger_last",
+    "emo_frustration_last",
+    "emo_confusion_last",
+    "emo_happiness_mean",
+    "first_intent_refund_request",
+    "first_intent_order_cancellation",
+    "first_intent_order_tracking",
+    "first_intent_payment_issue",
+    "first_intent_product_complaint",
+    "first_intent_technical_support",
+    "first_intent_account_access",
+    "first_intent_subscription_issue",
+    "first_intent_delivery_issue",
+    "first_intent_general_inquiry",
+    "first_intent_return_replacement",
+    "first_intent_other",
+    "intent_conf_mean",
+    "intent_conf_last",
+    "n_distinct_intents",
+    "intent_changed",
+    "repeated_intent_msgs",
+    "n_customer_msgs",
+    "n_agent_msgs",
+    "customer_chars_mean",
+    "customer_chars_max",
+    "caps_ratio_max",
+    "exclaim_count",
+    "question_msgs",
+    "neg_msgs_after_agent_reply",
+    "pending_customer_msgs",
+    "unanswered_questions",
+    "customer_msgs_per_hour",
+    "minutes_since_start",
+    "has_agent_reply",
+    "minutes_since_last_agent",
+    "first_response_min",
+    "max_agent_delay_min",
+    "mean_agent_delay_min",
+    "customer_msgs_last_60min",
+    "previous_conversations",
+    "previous_escalations"
+  ],
+  "n_features": 59,
+  "calibration": {
+    "method": "platt_on_validation",
+    "coef": 0.7938300532671962,
+    "intercept": -4.244173357486658
+  },
+  "decision_threshold": 0.02647952039733531,
+  "threshold_rule": "maximise F2 on calibrated validation probabilities",
+  "threshold_validation_stats": {
+    "precision": 0.039711191335740074,
+    "recall": 0.37122557726465366,
+    "f2": 0.13905522288755823
+  },
+  "risk_levels": {
+    "high": ">= 0.0265 (decision threshold)",
+    "medium": ">= 0.0085 (validation recall 0.90 point, capped at decision threshold)",
+    "low": "below medium"
+  },
+  "medium_threshold": 0.008500046760026329,
+  "scale_pos_weight": 24.7320692497939,
+  "train_rows": 60013,
+  "validation_rows": 39234,
+  "feature_medians_train": {
+    "sent_neg_mean": 0.4411,
+    "sent_neg_max": 0.7446,
+    "sent_neg_last": 0.2987,
+    "sent_pos_mean": 0.0462,
+    "neg_msg_count": 1.0,
+    "neg_msg_share": 0.5,
+    "neg_streak_at_end": 0.0,
+    "sent_neg_trend": 0.0,
+    "emo_anger_mean": 0.019,
+    "emo_anger_max": 0.0242,
+    "emo_frustration_mean": 0.2454,
+    "emo_frustration_max": 0.3822,
+    "emo_confusion_mean": 0.027299999999999998,
+    "emo_confusion_max": 0.0391,
+    "emo_sadness_mean": 0.011,
+    "emo_sadness_max": 0.0138,
+    "emo_fear_mean": 0.00505,
+    "emo_fear_max": 0.0062,
+    "emo_anger_last": 0.0131,
+    "emo_frustration_last": 0.1167,
+    "emo_confusion_last": 0.0101,
+    "emo_happiness_mean": 0.0334,
+    "first_intent_refund_request": 0.0,
+    "first_intent_order_cancellation": 0.0,
+    "first_intent_order_tracking": 0.0,
+    "first_intent_payment_issue": 0.0,
+    "first_intent_product_complaint": 0.0,
+    "first_intent_technical_support": 0.0,
+    "first_intent_account_access": 0.0,
+    "first_intent_subscription_issue": 0.0,
+    "first_intent_delivery_issue": 0.0,
+    "first_intent_general_inquiry": 0.0,
+    "first_intent_return_replacement": 0.0,
+    "first_intent_other": 0.0,
+    "intent_conf_mean": 0.9838,
+    "intent_conf_last": 0.9957,
+    "n_distinct_intents": 1.0,
+    "intent_changed": 0.0,
+    "repeated_intent_msgs": 0.0,
+    "n_customer_msgs": 1.0,
+    "n_agent_msgs": 0.0,
+    "customer_chars_mean": 117.75,
+    "customer_chars_max": 135.0,
+    "caps_ratio_max": 0.07142857142857142,
+    "exclaim_count": 0.0,
+    "question_msgs": 0.0,
+    "neg_msgs_after_agent_reply": 0.0,
+    "pending_customer_msgs": 1.0,
+    "unanswered_questions": 0.0,
+    "customer_msgs_per_hour": 1.0,
+    "minutes_since_start": 0.0,
+    "has_agent_reply": 0.0,
+    "minutes_since_last_agent": 0.0,
+    "first_response_min": 0.0,
+    "max_agent_delay_min": 0.0,
+    "mean_agent_delay_min": 0.0,
+    "customer_msgs_last_60min": 1.0,
+    "previous_conversations": 0.0,
+    "previous_escalations": 0.0
+  },
+  "label_definition": "WEAK labels from rules in ml/escalation/labels.py - not real escalation outcomes",
+  "feature_p75_train": {
+    "sent_neg_mean": 0.76465,
+    "sent_neg_max": 0.94,
+    "sent_neg_last": 0.8461,
+    "sent_pos_mean": 0.2331,
+    "neg_msg_count": 1.0,
+    "neg_msg_share": 1.0,
+    "neg_streak_at_end": 1.0,
+    "sent_neg_trend": 0.0,
+    "emo_anger_mean": 0.0841,
+    "emo_anger_max": 0.1369,
+    "emo_frustration_mean": 0.49375,
+    "emo_frustration_max": 0.7781,
+    "emo_confusion_mean": 0.244,
+    "emo_confusion_max": 0.5261,
+    "emo_sadness_mean": 0.03305,
+    "emo_sadness_max": 0.0542,
+    "emo_fear_mean": 0.008400000000000001,
+    "emo_fear_max": 0.0113,
+    "emo_anger_last": 0.0389,
+    "emo_frustration_last": 0.54,
+    "emo_confusion_last": 0.1015,
+    "emo_happiness_mean": 0.22390000000000007,
+    "first_intent_refund_request": 0.0,
+    "first_intent_order_cancellation": 0.0,
+    "first_intent_order_tracking": 0.0,
+    "first_intent_payment_issue": 0.0,
+    "first_intent_product_complaint": 0.0,
+    "first_intent_technical_support": 0.0,
+    "first_intent_account_access": 0.0,
+    "first_intent_subscription_issue": 0.0,
+    "first_intent_delivery_issue": 0.0,
+    "first_intent_general_inquiry": 0.0,
+    "first_intent_return_replacement": 0.0,
+    "first_intent_other": 0.0,
+    "intent_conf_mean": 0.9985,
+    "intent_conf_last": 0.9992,
+    "n_distinct_intents": 2.0,
+    "intent_changed": 1.0,
+    "repeated_intent_msgs": 0.0,
+    "n_customer_msgs": 2.0,
+    "n_agent_msgs": 1.0,
+    "customer_chars_mean": 138.0,
+    "customer_chars_max": 151.0,
+    "caps_ratio_max": 0.11538461538461539,
+    "exclaim_count": 1.0,
+    "question_msgs": 1.0,
+    "neg_msgs_after_agent_reply": 0.0,
+    "pending_customer_msgs": 1.0,
+    "unanswered_questions": 1.0,
+    "customer_msgs_per_hour": 1.693320790216369,
+    "minutes_since_start": 79.1,
+    "has_agent_reply": 1.0,
+    "minutes_since_last_agent": 11.383333333333333,
+    "first_response_min": 15.333333333333334,
+    "max_agent_delay_min": 19.833333333333332,
+    "mean_agent_delay_min": 16.066666666666666,
+    "customer_msgs_last_60min": 2.0,
+    "previous_conversations": 0.0,
+    "previous_escalations": 0.0
+  }
+}

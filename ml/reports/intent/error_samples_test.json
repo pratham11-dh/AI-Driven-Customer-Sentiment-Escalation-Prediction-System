@@ -1,0 +1,212 @@
+[
+  {
+    "text_raw": "I wasn't charged the correct amount for an item I purchased, how can I fix this?",
+    "target": "refund_request",
+    "pred": "payment_issue",
+    "conf": 1.0,
+    "source": "banking77"
+  },
+  {
+    "text_raw": "What do I need to do to change the address on my account?",
+    "target": "account_access",
+    "pred": "delivery_issue",
+    "conf": 0.998,
+    "source": "banking77"
+  },
+  {
+    "text_raw": "what does pending mean?",
+    "target": "payment_issue",
+    "pred": "other",
+    "conf": 0.998,
+    "source": "banking77"
+  },
+  {
+    "text_raw": "I have to delete my profile, how to od it?",
+    "target": "subscription_issue",
+    "pred": "account_access",
+    "conf": 0.99,
+    "source": "bitext_media"
+  },
+  {
+    "text_raw": "help me update my online roder before usend it",
+    "target": "general_inquiry",
+    "pred": "account_access",
+    "conf": 0.999,
+    "source": "bitext_ecom"
+  },
+  {
+    "text_raw": "i need a fucking user create it",
+    "target": "subscription_issue",
+    "pred": "account_access",
+    "conf": 0.914,
+    "source": "bitext_media"
+  },
+  {
+    "text_raw": "how long will it take to ship replacement product",
+    "target": "order_tracking",
+    "pred": "delivery_issue",
+    "conf": 0.997,
+    "source": "bitext_ecom"
+  },
+  {
+    "text_raw": "what's the definition of remunerative",
+    "target": "other",
+    "pred": "refund_request",
+    "conf": 0.999,
+    "source": "clinc150"
+  },
+  {
+    "text_raw": "How do I cancel a previous purchase",
+    "target": "refund_request",
+    "pred": "order_cancellation",
+    "conf": 0.731,
+    "source": "banking77"
+  },
+  {
+    "text_raw": "I can't afford purchase {{Order Number}}",
+    "target": "order_cancellation",
+    "pred": "general_inquiry",
+    "conf": 0.967,
+    "source": "bitext_cs"
+  },
+  {
+    "text_raw": "could i deleet my fucking profile",
+    "target": "subscription_issue",
+    "pred": "account_access",
+    "conf": 1.0,
+    "source": "bitext_media"
+  },
+  {
+    "text_raw": "I didn't buy this twice",
+    "target": "payment_issue",
+    "pred": "other",
+    "conf": 0.921,
+    "source": "banking77"
+  },
+  {
+    "text_raw": "can you tell me when my item will get here",
+    "target": "order_tracking",
+    "pred": "delivery_issue",
+    "conf": 1.0,
+    "source": "clinc150"
+  },
+  {
+    "text_raw": "I no longer live at my address on file, how do I change it?",
+    "target": "account_access",
+    "pred": "delivery_issue",
+    "conf": 0.828,
+    "source": "banking77"
+  },
+  {
+    "text_raw": "Should I just wait until the post office sends a change of address form?",
+    "target": "account_access",
+    "pred": "delivery_issue",
+    "conf": 0.999,
+    "source": "banking77"
+  },
+  {
+    "text_raw": "I don't want order {{Order Number}}",
+    "target": "order_cancellation",
+    "pred": "general_inquiry",
+    "conf": 0.998,
+    "source": "bitext_cs"
+  },
+  {
+    "text_raw": "My address has changed. How do I report it?",
+    "target": "account_access",
+    "pred": "delivery_issue",
+    "conf": 0.999,
+    "source": "banking77"
+  },
+  {
+    "text_raw": "I need to update my current address",
+    "target": "account_access",
+    "pred": "delivery_issue",
+    "conf": 0.999,
+    "source": "banking77"
+  },
+  {
+    "text_raw": "why won't you let me pay with my credit card",
+    "target": "payment_issue",
+    "pred": "general_inquiry",
+    "conf": 0.999,
+    "source": "clinc150"
+  },
+  {
+    "text_raw": "I'd like to see the fucking pla prices, can I get some help?",
+    "target": "subscription_issue",
+    "pred": "general_inquiry",
+    "conf": 0.54,
+    "source": "bitext_media"
+  },
+  {
+    "text_raw": "I'd like to know about the shipping ocsts, can you find some information?",
+    "target": "general_inquiry",
+    "pred": "delivery_issue",
+    "conf": 1.0,
+    "source": "bitext_ecom"
+  },
+  {
+    "text_raw": "I would like to cancel a payment. I purchased something several days ago and i still have not received it.",
+    "target": "refund_request",
+    "pred": "payment_issue",
+    "conf": 0.939,
+    "source": "banking77"
+  },
+  {
+    "text_raw": "i dont remember my passeord how can i recover it",
+    "target": "account_access",
+    "pred": "order_tracking",
+    "conf": 0.775,
+    "source": "bitext_ecom"
+  },
+  {
+    "text_raw": "need to report a daamged product where can i do it",
+    "target": "delivery_issue",
+    "pred": "product_complaint",
+    "conf": 0.806,
+    "source": "bitext_ecom"
+  },
+  {
+    "text_raw": "are ya open today",
+    "target": "general_inquiry",
+    "pred": "other",
+    "conf": 1.0,
+    "source": "bitext_ecom"
+  },
+  {
+    "text_raw": "want assistance to see order {{Order Number}} syatus",
+    "target": "order_tracking",
+    "pred": "general_inquiry",
+    "conf": 0.991,
+    "source": "bitext_cs"
+  },
+  {
+    "text_raw": "I want to return an item.",
+    "target": "refund_request",
+    "pred": "return_replacement",
+    "conf": 0.994,
+    "source": "banking77"
+  },
+  {
+    "text_raw": "can uhelp me see my plab",
+    "target": "subscription_issue",
+    "pred": "order_tracking",
+    "conf": 0.999,
+    "source": "bitext_media"
+  },
+  {
+    "text_raw": "I am concerned about the security in my account and would like to make a dispute.",
+    "target": "payment_issue",
+    "pred": "account_access",
+    "conf": 1.0,
+    "source": "banking77"
+  },
+  {
+    "text_raw": "i have to create a fuckingaccount i need help",
+    "target": "subscription_issue",
+    "pred": "account_access",
+    "conf": 1.0,
+    "source": "bitext_media"
+  }
+]

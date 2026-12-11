@@ -1,0 +1,74 @@
+{
+  "twcs": {
+    "path": "/Users/prathamdhingra/Downloads/archive/twcs/twcs.csv",
+    "rows": 2811774,
+    "columns": [
+      "tweet_id",
+      "author_id",
+      "inbound",
+      "created_at",
+      "text",
+      "response_tweet_id",
+      "in_response_to_tweet_id"
+    ],
+    "dtypes": {
+      "tweet_id": "int64",
+      "author_id": "object",
+      "inbound": "bool",
+      "created_at": "object",
+      "text": "object",
+      "response_tweet_id": "object",
+      "in_response_to_tweet_id": "float64"
+    },
+    "missing_values": {
+      "tweet_id": 0,
+      "author_id": 0,
+      "inbound": 0,
+      "created_at": 0,
+      "text": 0,
+      "response_tweet_id": 1040629,
+      "in_response_to_tweet_id": 794335
+    },
+    "missing_explained": "response_tweet_id empty = nobody replied; in_response_to_tweet_id empty = thread start",
+    "duplicate_tweet_ids": 0,
+    "duplicate_texts": 29156,
+    "inbound_share": 0.5469298030353791,
+    "companies": 108,
+    "date_range": [
+      "2008-05-08 20:13:59+00:00",
+      "2017-12-03 23:14:01+00:00"
+    ],
+    "has_escalation_label": false,
+    "label_columns_found": [],
+    "licence": "Kaggle 'Customer Support on Twitter' (ThoughtVector); believed CC BY-NC-SA 4.0 - UNVERIFIED, non-commercial terms would restrict commercial use",
+    "suitability": "Real multi-turn customer<->company conversations with timestamps: suitable for conversation-level features. No escalation outcome -> weak labels required."
+  },
+  "bitext_customer_support_27k": {
+    "rows": 26872,
+    "columns": [
+      "flags",
+      "instruction",
+      "category",
+      "intent",
+      "response"
+    ],
+    "missing_values": {
+      "flags": 0,
+      "instruction": 0,
+      "category": 0,
+      "intent": 0,
+      "response": 0
+    },
+    "duplicate_instructions": 2237,
+    "has_escalation_label": false,
+    "contact_human_agent_rows": 999,
+    "suitability": "Single-turn synthetic request/response pairs: no conversations, no timestamps, no outcome. Not usable for conversation-level escalation. (Its 'contact_human_agent' intent is a single-message request type, not an escalation outcome.)"
+  },
+  "other_public_datasets_reviewed_not_downloaded": {
+    "ABCD (ASAPP Action-Based Conversations)": "multi-turn e-commerce support with agent actions; no escalation outcome field",
+    "MultiWOZ / Taskmaster / Schema-Guided Dialogue": "task-oriented booking dialogues, no support escalation",
+    "Ubuntu Dialogue Corpus": "technical help chats, no escalation labels",
+    "Kaggle 'Customer Support Ticket Dataset'": "synthetic tickets with priority/status fields; synthetic, not real escalation outcomes"
+  },
+  "conclusion": "No available dataset contains real historical escalation outcomes. Model 4 is trained on TWCS e-commerce conversations with documented WEAK labels (ml/escalation/labels.py). Metrics measure agreement with those weak labels, not real-world escalation accuracy."
+}

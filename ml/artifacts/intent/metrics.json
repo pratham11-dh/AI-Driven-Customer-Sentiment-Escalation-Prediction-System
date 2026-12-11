@@ -1,0 +1,943 @@
+{
+  "selected_model": "roberta",
+  "base_model": "roberta-base",
+  "selection_rule": "highest validation macro-F1 on human-written subset; faster model if within 0.01",
+  "candidates_validation": {
+    "distilbert": {
+      "base_model": "distilbert-base-uncased",
+      "best_epoch": 3,
+      "val_accuracy": 0.991695059625213,
+      "val_macro_f1": 0.9917490941018827,
+      "val_natural_macro_f1": 0.9386231511604646,
+      "cpu_latency": {
+        "device": "cpu",
+        "machine": "arm64",
+        "n": 200,
+        "p50_ms": 10.77,
+        "p95_ms": 12.51
+      }
+    },
+    "roberta": {
+      "base_model": "roberta-base",
+      "best_epoch": 3,
+      "val_accuracy": 0.9944633730834753,
+      "val_macro_f1": 0.9943708569264066,
+      "val_natural_macro_f1": 0.9497509032360625,
+      "cpu_latency": {
+        "device": "cpu",
+        "machine": "arm64",
+        "n": 200,
+        "p50_ms": 20.93,
+        "p95_ms": 22.43
+      }
+    },
+    "tfidf_logreg_baseline": {
+      "val_macro_f1": 0.9936538183162306,
+      "test_macro_f1": 0.9920439582383548,
+      "test_natural_macro_f1": 0.9462162794227575,
+      "batch_ms_per_message_cpu": 0.05017084147247372
+    }
+  },
+  "validation": {
+    "n": 4696,
+    "accuracy": 0.9944633730834753,
+    "macro_precision": 0.994932119715274,
+    "macro_recall": 0.9938436820079698,
+    "macro_f1": 0.9943708569264066,
+    "weighted_precision": 0.9944831988960575,
+    "weighted_recall": 0.9944633730834753,
+    "weighted_f1": 0.9944594608229183,
+    "per_intent": {
+      "refund_request": {
+        "precision": 0.9960079840319361,
+        "recall": 0.998,
+        "f1": 0.997002997002997,
+        "support": 500
+      },
+      "order_cancellation": {
+        "precision": 0.9957446808510638,
+        "recall": 0.9957446808510638,
+        "f1": 0.9957446808510638,
+        "support": 235
+      },
+      "order_tracking": {
+        "precision": 0.9953051643192489,
+        "recall": 0.9724770642201835,
+        "f1": 0.9837587006960556,
+        "support": 218
+      },
+      "payment_issue": {
+        "precision": 0.9979959919839679,
+        "recall": 0.996,
+        "f1": 0.996996996996997,
+        "support": 500
+      },
+      "product_complaint": {
+        "precision": 0.9939024390243902,
+        "recall": 0.9939024390243902,
+        "f1": 0.9939024390243902,
+        "support": 164
+      },
+      "technical_support": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 164
+      },
+      "account_access": {
+        "precision": 0.9861386138613861,
+        "recall": 0.996,
+        "f1": 0.991044776119403,
+        "support": 500
+      },
+      "subscription_issue": {
+        "precision": 0.9979838709677419,
+        "recall": 0.99,
+        "f1": 0.9939759036144579,
+        "support": 500
+      },
+      "delivery_issue": {
+        "precision": 0.9881188118811881,
+        "recall": 0.998,
+        "f1": 0.9930348258706467,
+        "support": 500
+      },
+      "general_inquiry": {
+        "precision": 0.9940119760479041,
+        "recall": 0.996,
+        "f1": 0.995004995004995,
+        "support": 500
+      },
+      "return_replacement": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 415
+      },
+      "other": {
+        "precision": 0.9939759036144579,
+        "recall": 0.99,
+        "f1": 0.9919839679358717,
+        "support": 500
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "refund_request",
+        "order_cancellation",
+        "order_tracking",
+        "payment_issue",
+        "product_complaint",
+        "technical_support",
+        "account_access",
+        "subscription_issue",
+        "delivery_issue",
+        "general_inquiry",
+        "return_replacement",
+        "other"
+      ],
+      "rows_true_cols_pred": [
+        [
+          499,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          234,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          212,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          0,
+          498,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          163,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          164,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          498,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          3,
+          495,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          499,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          498,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          415,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          495
+        ]
+      ]
+    },
+    "report_text": "                    precision    recall  f1-score   support\n\n    refund_request     0.9960    0.9980    0.9970       500\norder_cancellation     0.9957    0.9957    0.9957       235\n    order_tracking     0.9953    0.9725    0.9838       218\n     payment_issue     0.9980    0.9960    0.9970       500\n product_complaint     0.9939    0.9939    0.9939       164\n technical_support     1.0000    1.0000    1.0000       164\n    account_access     0.9861    0.9960    0.9910       500\nsubscription_issue     0.9980    0.9900    0.9940       500\n    delivery_issue     0.9881    0.9980    0.9930       500\n   general_inquiry     0.9940    0.9960    0.9950       500\nreturn_replacement     1.0000    1.0000    1.0000       415\n             other     0.9940    0.9900    0.9920       500\n\n          accuracy                         0.9945      4696\n         macro avg     0.9949    0.9938    0.9944      4696\n      weighted avg     0.9945    0.9945    0.9945      4696\n"
+  },
+  "test": {
+    "n": 6737,
+    "accuracy": 0.9955469793676711,
+    "macro_precision": 0.9958961907742071,
+    "macro_recall": 0.9954913358005548,
+    "macro_f1": 0.9956880623838343,
+    "weighted_precision": 0.9955578552587222,
+    "weighted_recall": 0.9955469793676711,
+    "weighted_f1": 0.9955464990969789,
+    "per_intent": {
+      "refund_request": {
+        "precision": 0.9973544973544973,
+        "recall": 0.989501312335958,
+        "f1": 0.9934123847167325,
+        "support": 381
+      },
+      "order_cancellation": {
+        "precision": 0.9953488372093023,
+        "recall": 0.9907407407407407,
+        "f1": 0.9930394431554525,
+        "support": 216
+      },
+      "order_tracking": {
+        "precision": 0.9947368421052631,
+        "recall": 0.9921259842519685,
+        "f1": 0.9934296977660972,
+        "support": 381
+      },
+      "payment_issue": {
+        "precision": 0.9974937343358395,
+        "recall": 0.995,
+        "f1": 0.9962453066332916,
+        "support": 800
+      },
+      "product_complaint": {
+        "precision": 0.9948453608247423,
+        "recall": 1.0,
+        "f1": 0.9974160206718347,
+        "support": 193
+      },
+      "technical_support": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 179
+      },
+      "account_access": {
+        "precision": 0.9925,
+        "recall": 0.9925,
+        "f1": 0.9925,
+        "support": 800
+      },
+      "subscription_issue": {
+        "precision": 1.0,
+        "recall": 0.9922779922779923,
+        "f1": 0.9961240310077519,
+        "support": 777
+      },
+      "delivery_issue": {
+        "precision": 0.990086741016109,
+        "recall": 0.99875,
+        "f1": 0.9943995021779714,
+        "support": 800
+      },
+      "general_inquiry": {
+        "precision": 0.9937655860349127,
+        "recall": 0.99625,
+        "f1": 0.9950062421972534,
+        "support": 800
+      },
+      "return_replacement": {
+        "precision": 0.9983633387888707,
+        "recall": 1.0,
+        "f1": 0.9991809991809992,
+        "support": 610
+      },
+      "other": {
+        "precision": 0.9962593516209476,
+        "recall": 0.99875,
+        "f1": 0.9975031210986267,
+        "support": 800
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "refund_request",
+        "order_cancellation",
+        "order_tracking",
+        "payment_issue",
+        "product_complaint",
+        "technical_support",
+        "account_access",
+        "subscription_issue",
+        "delivery_issue",
+        "general_inquiry",
+        "return_replacement",
+        "other"
+      ],
+      "rows_true_cols_pred": [
+        [
+          377,
+          1,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          214,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          378,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          796,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          193,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          179,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          794,
+          0,
+          5,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          4,
+          771,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          799,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          797,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          610,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          799
+        ]
+      ]
+    },
+    "report_text": "                    precision    recall  f1-score   support\n\n    refund_request     0.9974    0.9895    0.9934       381\norder_cancellation     0.9953    0.9907    0.9930       216\n    order_tracking     0.9947    0.9921    0.9934       381\n     payment_issue     0.9975    0.9950    0.9962       800\n product_complaint     0.9948    1.0000    0.9974       193\n technical_support     1.0000    1.0000    1.0000       179\n    account_access     0.9925    0.9925    0.9925       800\nsubscription_issue     1.0000    0.9923    0.9961       777\n    delivery_issue     0.9901    0.9988    0.9944       800\n   general_inquiry     0.9938    0.9962    0.9950       800\nreturn_replacement     0.9984    1.0000    0.9992       610\n             other     0.9963    0.9988    0.9975       800\n\n          accuracy                         0.9955      6737\n         macro avg     0.9959    0.9955    0.9957      6737\n      weighted avg     0.9956    0.9955    0.9955      6737\n"
+  },
+  "test_by_source": {
+    "banking77": {
+      "n": 598,
+      "accuracy": 0.979933110367893,
+      "macro_f1": 0.982759064468949,
+      "weighted_f1": 0.9873027000633107
+    },
+    "bitext_cs": {
+      "n": 1767,
+      "accuracy": 0.99830220713073,
+      "macro_f1": 0.997207281843449,
+      "weighted_f1": 0.9983017533573246
+    },
+    "bitext_ecom": {
+      "n": 2819,
+      "accuracy": 0.9978715856686768,
+      "macro_f1": 0.9980998045586581,
+      "weighted_f1": 0.9980492006250248
+    },
+    "bitext_media": {
+      "n": 663,
+      "accuracy": 0.9909502262443439,
+      "macro_f1": 0.9954545454545455,
+      "weighted_f1": 0.9954545454545455
+    },
+    "clinc150": {
+      "n": 890,
+      "accuracy": 0.996629213483146,
+      "macro_f1": 0.9913690760114903,
+      "weighted_f1": 0.9982952114067674
+    },
+    "natural_text_subset": {
+      "n": 1488,
+      "accuracy": 0.9899193548387096,
+      "macro_precision": 0.9947885488099754,
+      "macro_recall": 0.9757357727724051,
+      "macro_f1": 0.9851110290662302,
+      "weighted_precision": 0.9959217596108911,
+      "weighted_recall": 0.9899193548387096,
+      "weighted_f1": 0.9928796197024597,
+      "per_intent": {
+        "refund_request": {
+          "precision": 0.987012987012987,
+          "recall": 0.95,
+          "f1": 0.9681528662420382,
+          "support": 80
+        },
+        "order_cancellation": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 0
+        },
+        "order_tracking": {
+          "precision": 1.0,
+          "recall": 0.9666666666666667,
+          "f1": 0.9830508474576272,
+          "support": 30
+        },
+        "payment_issue": {
+          "precision": 0.9948320413436692,
+          "recall": 0.9897172236503856,
+          "f1": 0.9922680412371134,
+          "support": 389
+        },
+        "product_complaint": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 0
+        },
+        "technical_support": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 0
+        },
+        "account_access": {
+          "precision": 0.9945945945945946,
+          "recall": 0.9735449735449735,
+          "f1": 0.983957219251337,
+          "support": 189
+        },
+        "subscription_issue": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 0
+        },
+        "delivery_issue": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 0
+        },
+        "general_inquiry": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 0
+        },
+        "return_replacement": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 0
+        },
+        "other": {
+          "precision": 0.9975031210986267,
+          "recall": 0.99875,
+          "f1": 0.9981261711430356,
+          "support": 800
+        }
+      }
+    }
+  },
+  "minority_intents_test": {
+    "technical_support": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 179
+    },
+    "product_complaint": {
+      "precision": 0.9948453608247423,
+      "recall": 1.0,
+      "f1": 0.9974160206718347,
+      "support": 193
+    },
+    "order_cancellation": {
+      "precision": 0.9953488372093023,
+      "recall": 0.9907407407407407,
+      "f1": 0.9930394431554525,
+      "support": 216
+    }
+  },
+  "twcs_unlabelled_check": {
+    "n": 400,
+    "predicted_distribution": {
+      "other": 158,
+      "account_access": 65,
+      "payment_issue": 44,
+      "subscription_issue": 42,
+      "general_inquiry": 40,
+      "technical_support": 15,
+      "delivery_issue": 14,
+      "refund_request": 12,
+      "product_complaint": 6,
+      "order_tracking": 2,
+      "order_cancellation": 1,
+      "return_replacement": 1
+    },
+    "confidence": {
+      "median": 0.99635,
+      "share_below_0.5": 0.015,
+      "share_below_0.8": 0.13
+    },
+    "examples_first_40": [
+      {
+        "text": "I am using idea Bill plans but when I take form Mumbai fort idea shop 299 plans with unlimited call &amp; 1 GB data per days 4 G 100 SMS free for one month I received Bill, bill plans 399 when I m email to customer service no reply I am not possible pay",
+        "intent": "subscription_issue",
+        "confidence": 0.9996
+      },
+      {
+        "text": "How many wives does @sainsburys energy think I have? \ud83d\ude02\ud83e\udd23\ud83d\ude02 https://t.co/X4X5t83Nd8",
+        "intent": "other",
+        "confidence": 0.9994
+      },
+      {
+        "text": "Need help @comcastcares @116136 no internet, no TV.  Two open tickets and no service at Beacon Reef Condo Islamorada @164413 https://t.co/S31fxFc0q5",
+        "intent": "other",
+        "confidence": 0.9966
+      },
+      {
+        "text": "@XboxSupport hi, how would i go about fixing a banned payment instrument",
+        "intent": "payment_issue",
+        "confidence": 0.999
+      },
+      {
+        "text": "@sainsburys your #darlington store needs to sort out Car Parking before Christmas melt down. Today was horrendous and we 4 weeks away. Bad move putting Argos in same store",
+        "intent": "general_inquiry",
+        "confidence": 0.9969
+      },
+      {
+        "text": "My phone has been frozen for hours now idk what to do",
+        "intent": "other",
+        "confidence": 0.9995
+      },
+      {
+        "text": "@hulu_support Not able to login on the iPhone app. App is up to date and I know I have the correct email and pword. Says try again later.",
+        "intent": "account_access",
+        "confidence": 0.9987
+      },
+      {
+        "text": "Hej! Jag skulle vilja g\u00f6ra en budf\u00f6rfr\u00e5gan p\u00e5 en 10\u00e5rig kille fr\u00e5n Fritids &gt; Hem. Cirka 7km avst\u00e5nd. @124285 @UPSHelp",
+        "intent": "other",
+        "confidence": 0.6162
+      },
+      {
+        "text": "Flying on a Ladybird @VirginAtlantic https://t.co/0ACi1pJA7T",
+        "intent": "other",
+        "confidence": 0.9994
+      },
+      {
+        "text": "idk if it's the weather but @115714 y'all service got worse. I Stay having 3G\ud83e\udd26\ud83c\udffd\u200d\u2642\ufe0f",
+        "intent": "subscription_issue",
+        "confidence": 0.9658
+      },
+      {
+        "text": "@hulu_support can I please get an answer as to why this difficult interface was adopted?",
+        "intent": "account_access",
+        "confidence": 0.7831
+      },
+      {
+        "text": "@115850 @AmazonHelp order ending with 68349 , what is the refund status ? kindly help as executive committed over phone 2 resolve soon",
+        "intent": "refund_request",
+        "confidence": 0.9997
+      },
+      {
+        "text": "@115858 get this music app off my FUCKING LOCK SCREEN!!!! #updatesaregarbage #iwillswitchtodroid #fixyourshit",
+        "intent": "subscription_issue",
+        "confidence": 0.738
+      },
+      {
+        "text": "Alright @115858 it's time to cut the shit. Why is my phone glitching?",
+        "intent": "other",
+        "confidence": 0.9924
+      },
+      {
+        "text": "Great news, my life might be a train wreck right now but at least Virgin America updates their movies and @116 is on the flight. https://t.co/SS4IEqWYbH",
+        "intent": "other",
+        "confidence": 0.9994
+      },
+      {
+        "text": ".nothing like 48 hours without internet service thanks to no call no show @116072 .. worst company EVER. \ud83d\udd95\ud83c\udffb",
+        "intent": "other",
+        "confidence": 0.9985
+      },
+      {
+        "text": "I\u2019m starting to get concerned. There is no label created for my @115911 iPhone X yet and it releases Friday. I hope I get it Friday.",
+        "intent": "account_access",
+        "confidence": 0.6165
+      },
+      {
+        "text": "@Uber_Support hi I have several $60 pending charges on my account and I only took one ride. Can I have some help with this issue",
+        "intent": "payment_issue",
+        "confidence": 0.9996
+      },
+      {
+        "text": "@127852 @XboxSupport when will I get my battlefront 2 beta code I pre ordered the elite trooper edition on September 29th on the Xbox store",
+        "intent": "general_inquiry",
+        "confidence": 0.8531
+      },
+      {
+        "text": "@airtel_care please do you have 4G LTE coverage in porthacourt if so in which areas?",
+        "intent": "subscription_issue",
+        "confidence": 0.9412
+      },
+      {
+        "text": "the only bank I trust @116016 STOLE $4,300 of my money !! at an atm machine and support doesn't help!\nthanks @116016",
+        "intent": "payment_issue",
+        "confidence": 0.9783
+      },
+      {
+        "text": "@AskAmex tried to get AmEx presale tix for CMAs from second sale began today. None have been available so what\u2019s the point of this presale?",
+        "intent": "general_inquiry",
+        "confidence": 0.9996
+      },
+      {
+        "text": "@AmericanAir Can\u2019t bring travel duffle bag on plane when it\u2019s THE bag I use? Guess I\u2019ll be using another airline.",
+        "intent": "other",
+        "confidence": 0.9993
+      },
+      {
+        "text": "@115858 I can't submit a review on an app @7230 - nothing happens when I click \"send\" - is this a bug \ud83d\udc1c https://t.co/XhSbuNQe64",
+        "intent": "subscription_issue",
+        "confidence": 0.3559
+      },
+      {
+        "text": "who do i need to fight because my package says delivered and i do not have it @115817",
+        "intent": "delivery_issue",
+        "confidence": 0.9996
+      },
+      {
+        "text": "@AzureSupport Experiencing abnormal rise in App Service response times in West Europe. 48s OPTIONS response from web api under light load.",
+        "intent": "payment_issue",
+        "confidence": 0.931
+      },
+      {
+        "text": "Thanks @115900 for an outage while I was streaming on @126456. 30 minutes lost stream time tonight/this morning",
+        "intent": "other",
+        "confidence": 0.9958
+      },
+      {
+        "text": "@TfL what's going on with the Chesham trains?",
+        "intent": "other",
+        "confidence": 0.9996
+      },
+      {
+        "text": "@DoorDash_Help Silk Road in Walnut Creek is open and your app says closed. Need to place an order, can you adjust?",
+        "intent": "account_access",
+        "confidence": 0.6914
+      },
+      {
+        "text": "@AskeBay I have not listed anything on ebay, nor have I bought anything in 2 months. Why am I being charged $23.",
+        "intent": "payment_issue",
+        "confidence": 0.9994
+      },
+      {
+        "text": "@115714 I ordered my iPhone X last week on Monday the 13th &amp; the manager at the retail location I ordered from asserted that it would be here before thanksgiving, and now they said it will be unavailable until December due to \u201cback ordering\u201d why is there a shortage ?",
+        "intent": "general_inquiry",
+        "confidence": 0.9796
+      },
+      {
+        "text": "@Safaricom_Care why have you guys block my SIM??",
+        "intent": "subscription_issue",
+        "confidence": 0.9604
+      },
+      {
+        "text": "@hulu_support @115940 We also need @11444 too for the disney section..one of the best new shows out there today! #HuluWishlist",
+        "intent": "other",
+        "confidence": 0.9992
+      },
+      {
+        "text": "@116245 what a joke spent loads of money on the phone no one knows why my order says collected and apparently managers are too busy to speak to sit in for two days waiting for a an item that doesnt turn up!!!!!!!!!!",
+        "intent": "payment_issue",
+        "confidence": 0.9939
+      },
+      {
+        "text": "@SCsupport i need help, i'm trying to delete supportify download from my connected apps but when i cancel access something went wrong cause supportify is still there... how do i delete it from there ?",
+        "intent": "subscription_issue",
+        "confidence": 0.9968
+      },
+      {
+        "text": "@AskLyft I just DM'd you a question.",
+        "intent": "account_access",
+        "confidence": 0.999
+      },
+      {
+        "text": "So my $12 ride just turned into $387. Really @115873 ??? https://t.co/0mxOCJC81m",
+        "intent": "payment_issue",
+        "confidence": 0.9995
+      },
+      {
+        "text": "Fighting with @VirginAmerica customer service is so frustrating. Points disappeared from my account because of a website error and then can't get them back for 24-72 hours or hold the fare? Not helpful.",
+        "intent": "payment_issue",
+        "confidence": 0.9768
+      },
+      {
+        "text": "Hey @118197 why do screws always come loose from the back of my laptop? \ud83d\ude44 #Junk",
+        "intent": "other",
+        "confidence": 0.9976
+      },
+      {
+        "text": "@LondonMidland Every single morning I log in to your WiFi and check the \u2018remember me\u2019 box and every single time it forgets me! Why!?",
+        "intent": "other",
+        "confidence": 0.8391
+      }
+    ]
+  }
+}

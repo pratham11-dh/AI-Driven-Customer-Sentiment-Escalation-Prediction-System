@@ -1,0 +1,155 @@
+{
+  "all": {
+    "n": 6737,
+    "model3_accuracy": 0.9955,
+    "model3_macro_f1": 0.9957,
+    "bot_accuracy": 0.9932,
+    "bot_macro_f1": 0.9936,
+    "rule_fired_share": 0.1609,
+    "rule_precision": 0.9815,
+    "overrode_model3": 16,
+    "overrides_correct": 0,
+    "overrides_that_broke_a_correct_model3": 16,
+    "model3_accuracy_where_rule_fired": 0.9963
+  },
+  "human_written": {
+    "n": 1488,
+    "model3_accuracy": 0.9899,
+    "model3_macro_f1": 0.5473,
+    "bot_accuracy": 0.9886,
+    "bot_macro_f1": 0.5471,
+    "rule_fired_share": 0.0806,
+    "rule_precision": 0.95,
+    "overrode_model3": 2,
+    "overrides_correct": 0,
+    "overrides_that_broke_a_correct_model3": 2,
+    "model3_accuracy_where_rule_fired": 0.9667
+  },
+  "bitext": {
+    "n": 5249,
+    "model3_accuracy": 0.9971,
+    "model3_macro_f1": 0.9143,
+    "bot_accuracy": 0.9945,
+    "bot_macro_f1": 0.9127,
+    "rule_fired_share": 0.1837,
+    "rule_precision": 0.9855,
+    "overrode_model3": 14,
+    "overrides_correct": 0,
+    "overrides_that_broke_a_correct_model3": 14,
+    "model3_accuracy_where_rule_fired": 1.0
+  },
+  "override_errors": [
+    {
+      "text": "I purchased a product but I chose a wrong size, I'd like to modify my fucking online order",
+      "gold": "general_inquiry",
+      "model3": "general_inquiry",
+      "conf": 1.0,
+      "bot": "return_replacement"
+    },
+    {
+      "text": "I bought a fucking product but I chose a wrong size, I need to update my online order",
+      "gold": "general_inquiry",
+      "model3": "general_inquiry",
+      "conf": 1.0,
+      "bot": "return_replacement"
+    },
+    {
+      "text": "I bought a product but I chose a wrong size, how do I change my fucking online order?",
+      "gold": "general_inquiry",
+      "model3": "general_inquiry",
+      "conf": 1.0,
+      "bot": "return_replacement"
+    },
+    {
+      "text": "I purchased a fucking product but I chose a wrong size, how do I modify my fucking online order ?",
+      "gold": "general_inquiry",
+      "model3": "general_inquiry",
+      "conf": 1.0,
+      "bot": "return_replacement"
+    },
+    {
+      "text": "i cant swap an item of order {{Order Number}}",
+      "gold": "general_inquiry",
+      "model3": "general_inquiry",
+      "conf": 1.0,
+      "bot": "return_replacement"
+    },
+    {
+      "text": "i bought a product but i chose a wrong size how can i change my fucking online order",
+      "gold": "general_inquiry",
+      "model3": "general_inquiry",
+      "conf": 1.0,
+      "bot": "return_replacement"
+    },
+    {
+      "text": "i want help to swap several articles of order113542617735902",
+      "gold": "general_inquiry",
+      "model3": "general_inquiry",
+      "conf": 1.0,
+      "bot": "return_replacement"
+    },
+    {
+      "text": "i bought a fucking product but i chose an wrong size how do i change my online order",
+      "gold": "general_inquiry",
+      "model3": "general_inquiry",
+      "conf": 1.0,
+      "bot": "return_replacement"
+    },
+    {
+      "text": "I need help to swap some itemsof order {{Order Number}}",
+      "gold": "general_inquiry",
+      "model3": "general_inquiry",
+      "conf": 1.0,
+      "bot": "return_replacement"
+    },
+    {
+      "text": "i need to cancel my reservation for rob at red robin",
+      "gold": "other",
+      "model3": "other",
+      "conf": 1.0,
+      "bot": "order_cancellation"
+    },
+    {
+      "text": "I bought a fucking product but I chose a wrong size, how do I update my fucking online order?",
+      "gold": "general_inquiry",
+      "model3": "general_inquiry",
+      "conf": 1.0,
+      "bot": "return_replacement"
+    },
+    {
+      "text": "I purchased a fucking product but I chose a wrong size, I got to change my fucknig online order",
+      "gold": "general_inquiry",
+      "model3": "general_inquiry",
+      "conf": 1.0,
+      "bot": "return_replacement"
+    },
+    {
+      "text": "can i swap chili for sloppy joe mix in the recipe",
+      "gold": "other",
+      "model3": "other",
+      "conf": 1.0,
+      "bot": "return_replacement"
+    },
+    {
+      "text": "i bought a product but i chose an wrong size can i update my fucking online order",
+      "gold": "general_inquiry",
+      "model3": "general_inquiry",
+      "conf": 1.0,
+      "bot": "return_replacement"
+    },
+    {
+      "text": "I bought a fucking product but I chose a wrong size, would it be possible to change my fucking online order?",
+      "gold": "general_inquiry",
+      "model3": "general_inquiry",
+      "conf": 1.0,
+      "bot": "return_replacement"
+    },
+    {
+      "text": "i purchased a fucking product but i choise a wrong size how to update my online order",
+      "gold": "general_inquiry",
+      "model3": "general_inquiry",
+      "conf": 1.0,
+      "bot": "return_replacement"
+    }
+  ]
+}

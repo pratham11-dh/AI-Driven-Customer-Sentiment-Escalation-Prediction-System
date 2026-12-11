@@ -1,0 +1,302 @@
+{
+  "negative->neutral": [
+    {
+      "text_raw": "@user Megyn, Please interview Halderman from the Univ of Michigan re:discrepancy in the results in counties with e-voting machines.",
+      "conf": 0.979
+    },
+    {
+      "text_raw": "Spain probe Cristiano Ronaldo after tax evasion\u00a0reports",
+      "conf": 0.978
+    },
+    {
+      "text_raw": "That time @user arrived in #Russia and the FSB's Olga Kostina was waiting at the airport to facilitate his defec\u2026",
+      "conf": 0.978
+    },
+    {
+      "text_raw": "@user @user Do you even know who Nancy Pelosi and Harry Reid are and what years they had control?",
+      "conf": 0.977
+    },
+    {
+      "text_raw": "#Japan Issues Emergency Pamphlets to Inform Citizens to Prepare for Possible #Nuclear #War with North #Korea:",
+      "conf": 0.976
+    },
+    {
+      "text_raw": "George Soros' Son Pictured At Anti-Trump Riot? (PHOTO) via @user",
+      "conf": 0.975
+    },
+    {
+      "text_raw": "Greece: Adult vaccination in an age of austerity",
+      "conf": 0.974
+    },
+    {
+      "text_raw": "@user @user do you think Malcolm X, Muhammad Ali, and MLK, ever had drinks with the KKK? \ud83e\udd14",
+      "conf": 0.972
+    },
+    {
+      "text_raw": "#BreakingNewslist of the terrorist groups at #Jordan meeting are..#Hamas #katabThawratAlAshreen #AlJaishAlislami #BaathParty & others",
+      "conf": 0.972
+    },
+    {
+      "text_raw": "China concedes to North Korean request to censor searches for \"Kim Fatty the Third\"",
+      "conf": 0.971
+    },
+    {
+      "text_raw": "@user @user @user @user @user @user Next up no wall on the Mexican border.",
+      "conf": 0.971
+    },
+    {
+      "text_raw": "George Soros from 7:30 at the video timeline speaks of his involvement with his fellow Jewish community being...",
+      "conf": 0.97
+    }
+  ],
+  "negative->positive": [
+    {
+      "text_raw": "Is this the best George soros could come up lots of love",
+      "conf": 0.991
+    },
+    {
+      "text_raw": "#ThankYouObama for creating the strongest @user in almost a century and electing @user",
+      "conf": 0.987
+    },
+    {
+      "text_raw": "Hopeful this day goes by quick. \ud83d\ude0f #NationalFastFoodDay",
+      "conf": 0.981
+    },
+    {
+      "text_raw": "The AMERICAN INSTITUTE OF HOMEOPATHY just demonstrated their profound incompetence.comedy gold!https://t.co/itruuyceww via @user",
+      "conf": 0.971
+    },
+    {
+      "text_raw": "The phoenix cried fat tears of pearlWhen the dragon snapped up his best girl \ud83c\udfb6 @user #FantasticBeasts #FBNewthttps://t.co/4g5lyjV9S3",
+      "conf": 0.962
+    },
+    {
+      "text_raw": "@user @user Pretty funny. Maybe nuclear hay wagons are next? :)))",
+      "conf": 0.959
+    },
+    {
+      "text_raw": "There are children that only know a black man as POTUS...my God! #ThankYouObama",
+      "conf": 0.952
+    },
+    {
+      "text_raw": "@user @user @user Face is crooked? Please, she is stunning. You'd crawl thru 3 miles of dog poop for 10 sec of her time",
+      "conf": 0.941
+    },
+    {
+      "text_raw": "The deplorables will have an awesome four year long hangover, think salt and hemroids, head in a sack bar of (cont)",
+      "conf": 0.937
+    },
+    {
+      "text_raw": "@user Michael Moore must be the biggest Bronotsaurus; big, fat & lazy!!",
+      "conf": 0.932
+    },
+    {
+      "text_raw": "Why is Bradley Cooper here..... #ThankYouObama",
+      "conf": 0.93
+    },
+    {
+      "text_raw": "It could all be true and @user  @user Drone strikes & flying around on Air Force 1 has caused it!",
+      "conf": 0.928
+    }
+  ],
+  "neutral->negative": [
+    {
+      "text_raw": "#DAPL is a waste of time & money.  We need to focus our time & money on reusable energy and get away from fossil fuels.",
+      "conf": 0.978
+    },
+    {
+      "text_raw": "@user The GRIT that defeated Nazi war machine in Russia,in winter, is something to be feared, BUT same humans throw away women&orphans",
+      "conf": 0.976
+    },
+    {
+      "text_raw": "Hey #deplorables your boy is screwing you already.",
+      "conf": 0.974
+    },
+    {
+      "text_raw": "THAT SANDY HOOK GUN CONTROL VIDEO REALLY SHOOK ME UP",
+      "conf": 0.974
+    },
+    {
+      "text_raw": "Well sorry Obama and Dems-there's a new Sheriff in town and he won't allow that stupid crap! #TrumpsTheMan",
+      "conf": 0.973
+    },
+    {
+      "text_raw": "A lot of bad hombres!",
+      "conf": 0.973
+    },
+    {
+      "text_raw": "@user @user @user @user no trump is pushing to get rid of most those fools hence #draintheswamp",
+      "conf": 0.972
+    },
+    {
+      "text_raw": "We Are The Bad Hombres!",
+      "conf": 0.971
+    },
+    {
+      "text_raw": "No one understands #Westworld not even the actors Bloody brilliant",
+      "conf": 0.97
+    },
+    {
+      "text_raw": "@user A fine on that level does not really make much difference, does it \ud83d\ude14 #fracking destroys #environment @user",
+      "conf": 0.97
+    },
+    {
+      "text_raw": "@user @user @user that women is whacked!",
+      "conf": 0.969
+    },
+    {
+      "text_raw": "The Chicago Alliance Against Racism is protesting. #Deplorables",
+      "conf": 0.969
+    }
+  ],
+  "neutral->positive": [
+    {
+      "text_raw": "I'd love your thoughts on this!",
+      "conf": 0.994
+    },
+    {
+      "text_raw": "#FantasticBeasts for my last day visiting #chicago",
+      "conf": 0.992
+    },
+    {
+      "text_raw": "@user And another 1...they, the deplorables made it so easy 4 U! \"I love my uneducated\" B/C they R U!",
+      "conf": 0.991
+    },
+    {
+      "text_raw": "Happy Birthday! Can't wait on Dancing with thousands of Jesus? Oh god. I get things to gay marriage?   a spectacular",
+      "conf": 0.991
+    },
+    {
+      "text_raw": "#Aztecas #Maya #Indigenous Peruanos. Love it. #DAPL Shows What Happens When Indigenous Communities Unite-",
+      "conf": 0.99
+    },
+    {
+      "text_raw": "You can accept love!https://t.co/GkOUmepYJu #DominatingYourMind #DYM @user #NBAwards",
+      "conf": 0.99
+    },
+    {
+      "text_raw": "Get a gift card today and we'll add 20% at no charge @user #Christmas #FantasticBeasts @user",
+      "conf": 0.99
+    },
+    {
+      "text_raw": "i am so blessedben_verlander's photo",
+      "conf": 0.988
+    },
+    {
+      "text_raw": "@user @user @user @user @user another -> it's a real good on\u2026",
+      "conf": 0.988
+    },
+    {
+      "text_raw": "Comey still must go!",
+      "conf": 0.988
+    },
+    {
+      "text_raw": "Spend #BlackFriday IN #The602Club for the best deal, we talk #FantasticBeasts with @user & @user",
+      "conf": 0.987
+    },
+    {
+      "text_raw": "@user @user she clearly does! she did better & now has a better life. work hard & look after what you really need & want",
+      "conf": 0.987
+    }
+  ],
+  "positive->negative": [
+    {
+      "text_raw": "@user Really? I just got Medicaid and don't have to pay shit! I had $10k in hospital bills and paid nothing",
+      "conf": 0.971
+    },
+    {
+      "text_raw": "this picture drawn by muhammad ali is KILLING ME",
+      "conf": 0.955
+    },
+    {
+      "text_raw": "Ashley Graham is so hot wtf",
+      "conf": 0.953
+    },
+    {
+      "text_raw": "1st try \ud83d\ude2d\ud83d\ude2d #mannequinchallenge",
+      "conf": 0.95
+    },
+    {
+      "text_raw": "I don't think there has ever been a show that makes me cry almost every minute of every episode \ud83d\ude22\u2764 #ThisIsUs",
+      "conf": 0.945
+    },
+    {
+      "text_raw": "#Westworld has blown my fucking mind.",
+      "conf": 0.933
+    },
+    {
+      "text_raw": "@user @user We honestly did not know you guys were still alive. Grats! #DrainTheSwamp #NRA #FoxNews #realDonaldTrump",
+      "conf": 0.92
+    },
+    {
+      "text_raw": "Let LE officers protect their communities! Pundits merely upset at law enforcement for doing its job.",
+      "conf": 0.914
+    },
+    {
+      "text_raw": "I hope Donald trump builds a wall and says EA MADDEN EMOLOYEES ARE BAD HOMBRES @user",
+      "conf": 0.908
+    },
+    {
+      "text_raw": "That look on Putin's face shaking Obama's hand is priceless.",
+      "conf": 0.9
+    },
+    {
+      "text_raw": "LIAAAAAM OMG!!  \ud83d\udd25\ud83d\udd25\ud83d\udd25I JIST CAN'T.. I'M LOSING MY SHIT HERE OHSSKXVSJSB#LiamPayne #OneDirection #1D\u2026",
+      "conf": 0.898
+    },
+    {
+      "text_raw": "@user @user This guy will. Kansas has super voter registration laws & almost 0 fraud! If they put Kri\u2026",
+      "conf": 0.894
+    }
+  ],
+  "positive->neutral": [
+    {
+      "text_raw": "Is there anything Tim Duncan can't do?",
+      "conf": 0.977
+    },
+    {
+      "text_raw": "do i buy a ps4 or wait until persona 5 come out",
+      "conf": 0.976
+    },
+    {
+      "text_raw": "Hubby the spoiler. Valentines?",
+      "conf": 0.976
+    },
+    {
+      "text_raw": "Details of the \"LORD of VERMILION Re:3 x Persona 5\" collab. \"Phantom Campaign\" will be announced on a Nov. 30 live\u2026",
+      "conf": 0.974
+    },
+    {
+      "text_raw": "@user and Michael Moore in a 45 min wide-ranging, civil and informative election talk via @user",
+      "conf": 0.972
+    },
+    {
+      "text_raw": "\u2593 \u2661 \u2593 #Deutsch \u2593 \u2661 \u2593 BUCH <3 TIPP \u2593 \u2661 \u2593 #German \u2593 \u2661 \u2593  SEASON OF DESIRE - @user Momente des...",
+      "conf": 0.971
+    },
+    {
+      "text_raw": "LIVE on #Periscope: Justice for Kenneth Chamberlin Sr. #blacklivesmatter",
+      "conf": 0.971
+    },
+    {
+      "text_raw": "Steve Bannon\u2019s First Pick For President - POLITICO // hold on to your seats: it's @user",
+      "conf": 0.97
+    },
+    {
+      "text_raw": "#jerusalem is now trending in Malaysiahttps://t.co/3Tp6hN0Inf",
+      "conf": 0.968
+    },
+    {
+      "text_raw": "Prayers to #israel #israelisburning #haifa #jews #jerusalem",
+      "conf": 0.967
+    },
+    {
+      "text_raw": "When did #Thanksgiving turn into Valentines Day? So. Many. Couples. Pictures.",
+      "conf": 0.967
+    },
+    {
+      "text_raw": "Random photos from #NBAwards, mostly of poetry judges and poets.",
+      "conf": 0.966
+    }
+  ]
+}

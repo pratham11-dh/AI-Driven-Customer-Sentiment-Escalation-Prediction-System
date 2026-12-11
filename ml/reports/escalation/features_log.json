@@ -1,0 +1,23 @@
+{
+  "prediction_rows": 137827,
+  "conversations": 74727,
+  "conversations_dropped_trigger_at_first_message": 699,
+  "rows_by_split_label": {
+    "test_0": 38053,
+    "test_1": 527,
+    "train_0": 56758,
+    "train_1": 3255,
+    "validation_0": 38671,
+    "validation_1": 563
+  },
+  "conversations_by_split_label": {
+    "test_0": 21522,
+    "test_1": 229,
+    "train_0": 30000,
+    "train_1": 1213,
+    "validation_0": 21514,
+    "validation_1": 249
+  },
+  "n_features": 59,
+  "feature_missing_values": 0
+}

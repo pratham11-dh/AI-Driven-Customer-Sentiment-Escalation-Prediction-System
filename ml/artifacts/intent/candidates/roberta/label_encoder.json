@@ -1,0 +1,44 @@
+{
+  "labels": [
+    "refund_request",
+    "order_cancellation",
+    "order_tracking",
+    "payment_issue",
+    "product_complaint",
+    "technical_support",
+    "account_access",
+    "subscription_issue",
+    "delivery_issue",
+    "general_inquiry",
+    "return_replacement",
+    "other"
+  ],
+  "label2id": {
+    "refund_request": 0,
+    "order_cancellation": 1,
+    "order_tracking": 2,
+    "payment_issue": 3,
+    "product_complaint": 4,
+    "technical_support": 5,
+    "account_access": 6,
+    "subscription_issue": 7,
+    "delivery_issue": 8,
+    "general_inquiry": 9,
+    "return_replacement": 10,
+    "other": 11
+  },
+  "id2label": {
+    "0": "refund_request",
+    "1": "order_cancellation",
+    "2": "order_tracking",
+    "3": "payment_issue",
+    "4": "product_complaint",
+    "5": "technical_support",
+    "6": "account_access",
+    "7": "subscription_issue",
+    "8": "delivery_issue",
+    "9": "general_inquiry",
+    "10": "return_replacement",
+    "11": "other"
+  }
+}

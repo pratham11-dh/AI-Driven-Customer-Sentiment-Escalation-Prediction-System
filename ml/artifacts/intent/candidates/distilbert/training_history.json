@@ -1,0 +1,72 @@
+{
+  "config": {
+    "base_model": "distilbert-base-uncased",
+    "lr": 5e-05,
+    "epochs": 3,
+    "batch_size": 32,
+    "max_len": 64,
+    "patience": 1,
+    "seed": 42,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.06,
+    "class_weights": {
+      "refund_request": 0.907,
+      "order_cancellation": 1.164,
+      "order_tracking": 1.082,
+      "payment_issue": 0.907,
+      "product_complaint": 1.232,
+      "technical_support": 1.264,
+      "account_access": 0.907,
+      "subscription_issue": 0.907,
+      "delivery_issue": 0.907,
+      "general_inquiry": 0.907,
+      "return_replacement": 0.907,
+      "other": 0.907
+    },
+    "intents": [
+      "refund_request",
+      "order_cancellation",
+      "order_tracking",
+      "payment_issue",
+      "product_complaint",
+      "technical_support",
+      "account_access",
+      "subscription_issue",
+      "delivery_issue",
+      "general_inquiry",
+      "return_replacement",
+      "other"
+    ]
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.34981595939262183,
+      "val_loss": 0.03889812253974061,
+      "val_accuracy": 0.9914821124361158,
+      "val_macro_f1": 0.991992549419519,
+      "val_natural_macro_f1": 0.9334440498695546,
+      "epoch_seconds": 94.27026534080505
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.014418774097595548,
+      "val_loss": 0.044620418730723393,
+      "val_accuracy": 0.991695059625213,
+      "val_macro_f1": 0.992161500533061,
+      "val_natural_macro_f1": 0.9277532495562703,
+      "epoch_seconds": 99.14035105705261
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.0035305712711708984,
+      "val_loss": 0.04531364268551896,
+      "val_accuracy": 0.9927597955706985,
+      "val_macro_f1": 0.9930221322063854,
+      "val_natural_macro_f1": 0.9386231511604646,
+      "epoch_seconds": 99.15133237838745
+    }
+  ],
+  "best_epoch": 3,
+  "device": "cuda"
+}

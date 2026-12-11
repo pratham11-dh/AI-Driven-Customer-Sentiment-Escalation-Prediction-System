@@ -1,0 +1,27 @@
+{
+  "base_model": "distilbert-base-uncased",
+  "max_len": 128,
+  "preprocessing": "ml.sentiment.text_preprocessing.clean_text (demojize=True)",
+  "labels": [
+    "negative",
+    "neutral",
+    "positive"
+  ],
+  "training_config": {
+    "lr": 5e-05,
+    "class_weighting": "sqrt",
+    "epochs": 4,
+    "batch_size": 32,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.06,
+    "patience": 1,
+    "seed": 42,
+    "run_name": "distilbert-final",
+    "base_model": "distilbert-base-uncased",
+    "max_len": 128,
+    "device": "mps"
+  },
+  "best_epoch": 2,
+  "torch": "2.12.0",
+  "transformers": "5.10.2"
+}

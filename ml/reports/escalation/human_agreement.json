@@ -1,0 +1,84 @@
+{
+  "n_labelled": 50,
+  "n_skipped": 2,
+  "n_used": 48,
+  "splits": {
+    "test": 50
+  },
+  "human_yes": 22,
+  "sample_note": "25 weak-positive + 25 weak-negative test conversations (balanced, NOT the natural 1.4% rate): precision/recall here describe this sample only.",
+  "weak_rules_vs_human": {
+    "n": 48,
+    "agreement": 0.562,
+    "cohen_kappa": 0.128,
+    "precision_vs_human": 0.52,
+    "precision_ci95": [
+      0.335,
+      0.7
+    ],
+    "recall_vs_human": 0.591,
+    "recall_ci95": [
+      0.387,
+      0.767
+    ],
+    "confusion_human_rows": [
+      [
+        14,
+        12
+      ],
+      [
+        9,
+        13
+      ]
+    ]
+  },
+  "weak_precision_by_rule_type": {
+    "A1_agent_escalated": {
+      "n": 14,
+      "human_yes": 4,
+      "ci95": [
+        0.117,
+        0.546
+      ]
+    },
+    "customer_rules_C1_C4": {
+      "n": 11,
+      "human_yes": 9,
+      "ci95": [
+        0.523,
+        0.949
+      ]
+    },
+    "fisher_exact_p": 0.0154
+  },
+  "rule_negative_but_human_yes": 9,
+  "model4_threshold": 0.02353052211606321,
+  "model4_scored": 48,
+  "model4_vs_human": {
+    "n": 48,
+    "agreement": 0.812,
+    "cohen_kappa": 0.618,
+    "precision_vs_human": 0.842,
+    "precision_ci95": [
+      0.624,
+      0.945
+    ],
+    "recall_vs_human": 0.727,
+    "recall_ci95": [
+      0.518,
+      0.868
+    ],
+    "confusion_human_rows": [
+      [
+        23,
+        3
+      ],
+      [
+        6,
+        16
+      ]
+    ]
+  },
+  "model4_roc_auc_vs_human": 0.857,
+  "model4_roc_auc_vs_weak": 0.574
+}
